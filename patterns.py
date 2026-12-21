@@ -57,7 +57,7 @@ j == no-1
 """
 
 # CODE STRUCTURE:
-if i==0 or j==0 or i==no-1 or j==no-1:
+# if i==0 or j==0 or i==no-1 or j==no-1:
 
 # QUESTIONS:
 # 6. WAP to print hollow square
@@ -86,7 +86,7 @@ j == no//2
 """
 
 # CODE STRUCTURE:
-if i==no//2 or j==no//2
+# if i==no//2 or j==no//2
 
 # QUESTIONS:
 # 11. WAP to print plus pattern
@@ -114,7 +114,7 @@ i == j
 """
 
 # CODE STRUCTURE:
-if i==j
+# if i==j
 
 # QUESTIONS:
 # 16. WAP to print left diagonal
@@ -142,7 +142,7 @@ if i==j
 """
 
 # CODE STRUCTURE:
-if i+j==no-1
+# if i+j==no-1
 
 # QUESTIONS:
 # 21. WAP to print right diagonal
@@ -171,7 +171,7 @@ i == j
 """
 
 # CODE STRUCTURE:
-if i==j or i+j==no-1
+# if i==j or i+j==no-1
 
 # QUESTIONS:
 # 26. WAP to print X pattern
@@ -199,7 +199,7 @@ if i==j or i+j==no-1
 """
 
 # CODE STRUCTURE:
-if i>=j
+# if i>=j
 
 # QUESTIONS:
 # 31. WAP to print left triangle
@@ -227,7 +227,7 @@ if i>=j
 """
 
 # CODE STRUCTURE:
-if i+j<=no-1
+# if i+j<=no-1
 
 # QUESTIONS:
 # 36. WAP to print reverse left triangle
@@ -255,7 +255,7 @@ stars = i
 """
 
 # CODE STRUCTURE:
-print(' '*(no-i), end='')
+# print(' '*(no-i), end='')
 print('* '*i)
 
 # QUESTIONS:
@@ -284,7 +284,7 @@ stars = j
 """
 
 # CODE STRUCTURE:
-for j in range(no,0,-1)
+# for j in range(no,0,-1)
 
 # QUESTIONS:
 # 46. WAP to print reverse pyramid

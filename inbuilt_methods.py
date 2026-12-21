@@ -1767,7 +1767,7 @@ set1.union(set2)
 
 # all unique values
 
-{1,2} U {2,3}
+# {1,2} U {2,3}
 
 s1 = {1, 2}
 s2 = {2, 3}
