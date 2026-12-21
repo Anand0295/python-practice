@@ -28,11 +28,11 @@
 
 # QUESTIONS:
 # 1. WAP to print hello world using function
-# def prnt():
-#     print("hello world")
+def prnt():
+    print("hello world")
 
 
-# prnt()
+prnt()
 
 """
 hello world
@@ -40,11 +40,11 @@ hello world
 
 
 # 2. WAP to print your name using function
-# def name(name):
-#     print(name)
+def name(name):
+    print(name)
 
 
-# name(input("enter your name: "))
+name(input("enter your name: "))
 
 """
 enter your name: Anand
@@ -53,11 +53,11 @@ Anand
 
 
 # 3. WAP to print numbers from 1 to 10 using function
-# def num():
-#     for i in range(1, 11):
-#         print(i, end=" ")
+def num():
+    for i in range(1, 11):
+        print(i, end=" ")
 
-# num()
+num()
 
 """
 1 2 3 4 5 6 7 8 9 10
@@ -65,13 +65,13 @@ Anand
 
 
 # 4. WAP to print even numbers using function
-# def even(no):
-#     for i in range(1, no + 1):
-#         if i % 2 == 0:
-#             print(i, end=" ")
+def even(no):
+    for i in range(1, no + 1):
+        if i % 2 == 0:
+            print(i, end=" ")
 
 
-# even(int(input("enter a number: ")))
+even(int(input("enter a number: ")))
 
 """
 enter a number: 25
@@ -80,12 +80,12 @@ enter a number: 25
 
 
 # 5. WAP to print multiplication table using function
-# def mul(no):
-#     for i in range(1, no + 1):
-#         print(f"{no} * {i} = {no * i}")
+def mul(no):
+    for i in range(1, no + 1):
+        print(f"{no} * {i} = {no * i}")
 
 
-# mul(int(input("enter a number: ")))
+mul(int(input("enter a number: ")))
 
 """
 enter a number: 10
@@ -115,10 +115,10 @@ enter a number: 10
 
 # QUESTIONS:
 # 6. WAP to return sum of two numbers
-# def sum(a, b):
-#     return a + b
+def sum(a, b):
+    return a + b
 
-# print(sum(10, 5))
+print(sum(10, 5))
 
 """
 15
@@ -126,10 +126,10 @@ enter a number: 10
 
 
 # 7. WAP to return square of a number
-# def sq(a):
-#     return a**2
+def sq(a):
+    return a**2
 
-# print(sq(15))
+print(sq(15))
 
 """
 225
@@ -137,11 +137,11 @@ enter a number: 10
 
 
 # 8. WAP to return cube of a number
-# def cube(a):
-#     return a**3
+def cube(a):
+    return a**3
 
 
-# print(cube(3))
+print(cube(3))
 
 """
 27
@@ -149,14 +149,14 @@ enter a number: 10
 
 
 # 9. WAP to return factorial of number
-# def fact(no):
-#     fact = 1
-#     for i in range(1, no + 1):
-#         fact = fact * i
-#     return fact
+def fact(no):
+    fact = 1
+    for i in range(1, no + 1):
+        fact = fact * i
+    return fact
 
 
-# print(fact(5))
+print(fact(5))
 
 """
 120
@@ -164,27 +164,27 @@ enter a number: 10
 
 
 # 10. WAP to return reversed string
-# def rev(s):
-#     return s[::-1]
+def rev(s):
+    return s[::-1]
 
 
-# print(rev("hello"))
+print(rev("hello"))
 
 """
 olleh
 """
 
 
-# def reverse_string(s):
-#     rev = ""
+def reverse_string(s):
+    rev = ""
 
-#     for char in s:
-#         rev = char + rev
+    for char in s:
+        rev = char + rev
 
-#     return rev
+    return rev
 
 
-# print(reverse_string("python"))
+print(reverse_string("python"))
 
 """
 nohtyp
@@ -199,19 +199,19 @@ nohtyp
 #     | arguments mapped by position   |
 #     |--------------------------------|
 
-# function_name(10,20)
+function_name(10,20)
 
-# a = 10
-# b = 20
+a = 10
+b = 20
 
 
 # QUESTIONS:
 # 11. WAP to add two numbers using positional arguments
-# def add(a, b):
-#     return a + b
+def add(a, b):
+    return a + b
 
 
-# print(add(2, 3))
+print(add(2, 3))
 
 """
 5
@@ -219,11 +219,11 @@ nohtyp
 
 
 # 12. WAP to subtract two numbers using positional arguments
-# def sub(a, b):
-#     return a - b
+def sub(a, b):
+    return a - b
 
 
-# print(sub(5 - 6))
+print(sub(5 - 6))
 
 """
 1
@@ -231,11 +231,11 @@ nohtyp
 
 
 # 13. WAP to multiply two numbers using positional arguments
-# def mul(x, y):
-#     return x * y
+def mul(x, y):
+    return x * y
 
 
-# print(mul(2, 2))
+print(mul(2, 2))
 
 """
 4
@@ -243,11 +243,11 @@ nohtyp
 
 
 # 14. WAP to divide two numbers using positional arguments
-# def div(a, b):
-#     return a // b
+def div(a, b):
+    return a // b
 
 
-# print(div(10, 5))
+print(div(10, 5))
 
 """
 2
@@ -255,14 +255,14 @@ nohtyp
 
 
 # 15. WAP to swap two numbers using positional arguments
-# def swap(a, b):
-#     a = a + b
-#     b = a - b
-#     a = a - b
-#     return a, b
+def swap(a, b):
+    a = a + b
+    b = a - b
+    a = a - b
+    return a, b
 
 
-# print(swap(10, 20))
+print(swap(10, 20))
 
 """
 (20, 10)
@@ -277,16 +277,16 @@ nohtyp
 #     | values assigned using keyword  |
 #     |--------------------------------|
 
-# function_name(b=20,a=10)
+function_name(b=20,a=10)
 
 
 # QUESTIONS:
 # 16. WAP to create student details using keyword args
-# def student_details(name, age, course):
-#     return name, age, course
+def student_details(name, age, course):
+    return name, age, course
 
 
-# print(student_details(name="Anand", age=21, course="Python"))
+print(student_details(name="Anand", age=21, course="Python"))
 
 """
 ('Anand', 21, 'Python')
@@ -295,11 +295,11 @@ nohtyp
 # 17. WAP to create employee details using keyword args
 
 
-# def employee_details(name, salary, department):
-#     return name, salary, department
+def employee_details(name, salary, department):
+    return name, salary, department
 
 
-# print(employee_details(name="Ram", salary=50000, department="IT"))
+print(employee_details(name="Ram", salary=50000, department="IT"))
 
 """
 ('Ram', 50000, 'IT')
@@ -307,11 +307,11 @@ nohtyp
 
 
 # 18. WAP to create bank account using keyword args
-# def bank_account(name, account_no, balance):
-#     return name, account_no, balance
+def bank_account(name, account_no, balance):
+    return name, account_no, balance
 
 
-# print(bank_account(name="Sam", account_no=12345, balance=10000))
+print(bank_account(name="Sam", account_no=12345, balance=10000))
 
 """
 ('Sam', 12345, 10000)
@@ -319,12 +319,12 @@ nohtyp
 
 
 # 19. WAP to create product bill using keyword args
-# def product_bill(shirt, shoes, watch):
-#     total = shirt + shoes + watch
-#     return total
+def product_bill(shirt, shoes, watch):
+    total = shirt + shoes + watch
+    return total
 
 
-# print(product_bill(shirt=800, shoes=1500, watch=2000))
+print(product_bill(shirt=800, shoes=1500, watch=2000))
 
 """
 Output:
@@ -332,14 +332,14 @@ Output:
 """
 
 # 20. WAP to create login system using keyword args
-# def login(username, password):
-#     if username == "admin" and password == "1234":
-#         return "Login Successful"
+def login(username, password):
+    if username == "admin" and password == "1234":
+        return "Login Successful"
 
-#     return "Invalid Login"
+    return "Invalid Login"
 
 
-# print(login(username="admin", password="1234"))
+print(login(username="admin", password="1234"))
 
 """
 Output:
@@ -358,11 +358,11 @@ Login Successful
 
 # QUESTIONS:
 # 21. WAP to add numbers using default parameter
-# def sum(a, b, c, d=4):
-#     return a + b + c + d
+def sum(a, b, c, d=4):
+    return a + b + c + d
 
 
-# print(sum(1, 2, 3))
+print(sum(1, 2, 3))
 
 """
 10
@@ -370,11 +370,11 @@ Login Successful
 
 
 # 22. WAP to calculate SI using default rate
-# def simple_interest(p, t, r=5):
-#     return (p * t * r) / 100
+def simple_interest(p, t, r=5):
+    return (p * t * r) / 100
 
 
-# print(simple_interest(1000, 2))
+print(simple_interest(1000, 2))
 
 """
 Output:
@@ -382,11 +382,11 @@ Output:
 """
 
 # 23. WAP to print greeting using default parameter
-# def greet(a="hello"):
-#     return a
+def greet(a="hello"):
+    return a
 
 
-# print(greet())
+print(greet())
 
 """
 hello
@@ -394,11 +394,11 @@ hello
 
 
 # 24. WAP to calculate salary with default bonus
-# def salary(amount, bonus=2000):
-#     return amount + bonus
+def salary(amount, bonus=2000):
+    return amount + bonus
 
 
-# print(salary(30000))
+print(salary(30000))
 
 """
 Output:
@@ -407,11 +407,11 @@ Output:
 
 
 # 25. WAP to create default login credentials
-# def login(username="admin", password="1234"):
-#     return username, password
+def login(username="admin", password="1234"):
+    return username, password
 
 
-# print(login())
+print(login())
 
 """
 Output:
@@ -419,7 +419,7 @@ Output:
 """
 
 # =========================================================
-# VARIABLE LENGTH ARGUMENTS (*args)
+VARIABLE LENGTH ARGUMENTS (*args)
 # =========================================================
 
 # def function_name(*args):
@@ -427,19 +427,19 @@ Output:
 #     | stores multiple values tuple   |
 #     |--------------------------------|
 
-# function_name(1,2,3,4)
+function_name(1,2,3,4)
 
 
 # QUESTIONS:
 # 26. WAP to find sum using *args
-# def sum(*args):
-#     total = 0
-#     for i in args:
-#         total += i
-#     return total
+def sum(*args):
+    total = 0
+    for i in args:
+        total += i
+    return total
 
 
-# print(sum(1, 2, 3, 4, 5))
+print(sum(1, 2, 3, 4, 5))
 
 """
 15
@@ -448,14 +448,14 @@ Output:
 
 # 27. WAP to find largest number using *args
 # 28. WAP to multiply all numbers using *args
-# def mul(*args):
-#     total = 1
-#     for i in args:
-#         total *= i
-#     return total
+def mul(*args):
+    total = 1
+    for i in args:
+        total *= i
+    return total
 
 
-# print(mul(15, 15))
+print(mul(15, 15))
 
 """
 225
@@ -463,24 +463,24 @@ Output:
 
 
 # 29. WAP to print all elements using *args
-# def display(*args):
-#     for i in args:
-#         return args
+def display(*args):
+    for i in args:
+        return args
 
 
-# print(display("hello", "hi", 1, 2, 3))
+print(display("hello", "hi", 1, 2, 3))
 
 """
 ('hello', 'hi', 1, 2, 3)
 """
 
 
-# def display(*args):
-#     for i in args:
-#         print(i)
+def display(*args):
+    for i in args:
+        print(i)
 
 
-# print(display("hello", "hi", 1, 2, 3))
+print(display("hello", "hi", 1, 2, 3))
 
 """
 hello
@@ -493,21 +493,21 @@ None
 
 
 # 30. WAP to count total arguments using *args
-# def count(*args):
-#     count = 0
-#     for i in args:
-#         count += 1
-#     return count
+def count(*args):
+    count = 0
+    for i in args:
+        count += 1
+    return count
 
 
-# print(count(1, 2, 3, 4, 5, "hello", "hi"))
+print(count(1, 2, 3, 4, 5, "hello", "hi"))
 
 """ 
 7
 """
 
 # =========================================================
-# VARIABLE KEYWORD ARGUMENTS (**kwargs)
+VARIABLE KEYWORD ARGUMENTS (**kwargs)
 # =========================================================
 
 # def function_name(**kwargs):
@@ -518,11 +518,11 @@ None
 
 # QUESTIONS:
 # 31. WAP to create student dictionary using **kwargs
-# def student_details(**kwargs):
-#     return kwargs
+def student_details(**kwargs):
+    return kwargs
 
 
-# print(student_details(name="Anand", age=21, course="Python"))
+print(student_details(name="Anand", age=21, course="Python"))
 
 """
 {'name': 'Anand', 'age': 21, 'course': 'Python'}
@@ -530,22 +530,22 @@ None
 
 
 # 32. WAP to create employee dictionary using **kwargs
-# def employee_details(**kwargs):
-#     return kwargs
+def employee_details(**kwargs):
+    return kwargs
 
 
-# print(employee_details(name="Ram", salary=50000, department="IT"))
+print(employee_details(name="Ram", salary=50000, department="IT"))
 
 """
 {'name': 'Ram', 'salary': 50000, 'department': 'IT'}
 """
 
 # 33. WAP to create product details using **kwargs
-# def product_details(**kwargs):
-#     return kwargs
+def product_details(**kwargs):
+    return kwargs
 
 
-# print(product_details(name="Laptop", price=50000, brand="Dell"))
+print(product_details(name="Laptop", price=50000, brand="Dell"))
 
 """
 Output:
@@ -554,12 +554,12 @@ Output:
 
 
 # 34. WAP to print keys and values using **kwargs
-# def print_details(**kwargs):
-#     for key, value in kwargs.items():
-#         print(key, ":", value)
+def print_details(**kwargs):
+    for key, value in kwargs.items():
+        print(key, ":", value)
 
 
-# print_details(name="Anand", city="Chennai")
+print_details(name="Anand", city="Chennai")
 
 """
 Output:
@@ -569,11 +569,11 @@ city : Chennai
 
 
 # 35. WAP to count keyword arguments using **kwargs
-# def count_kwargs(**kwargs):
-#     return len(kwargs)
+def count_kwargs(**kwargs):
+    return len(kwargs)
 
 
-# print(count_kwargs(name="Anand", age=21, course="Python"))
+print(count_kwargs(name="Anand", age=21, course="Python"))
 
 """
 Output:
@@ -598,7 +598,7 @@ Output:
 
 
 # =========================================================
-# ONLY KEYWORD ARGUMENTS (*)
+ONLY KEYWORD ARGUMENTS (*)
 # =========================================================
 
 # def function_name(*,a,b):
@@ -615,7 +615,7 @@ Output:
 
 
 # =========================================================
-# COMBINATION OF (/, *)
+COMBINATION OF (/, *)
 # =========================================================
 
 # def function_name(a,b,/,*,c,d):
@@ -728,7 +728,7 @@ Output:
 # =========================================================
 
 # FORMULAS:
-#
+
 # left line      -> j == 0
 # right line     -> j == no-1
 # top line       -> i == 0

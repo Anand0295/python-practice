@@ -25,9 +25,9 @@
 
 
 # 1. WAP to print all elements in a list
-# n = eval(input("enter a list: "))
-# for i in n:
-#     print(i, end=" ")
+n = eval(input("enter a list: "))
+for i in n:
+    print(i, end=" ")
 
 
 """
@@ -36,9 +36,9 @@ enter a list: [1,2,3,4,5]
 """
 
 # 2. WAP to print all characters in a string
-# n = input("enter a string: ")
-# for i in n:
-#     print(i, end=" ")
+n = input("enter a string: ")
+for i in n:
+    print(i, end=" ")
 
 """
 enter a string: hello world
@@ -46,9 +46,9 @@ h e l l o   w o r l d
 """
 
 # 3. WAP to print all elements in a tuple
-# n = eval(input("enter a tuple: "))
-# for i in n:
-#     print(i, end=" ")
+n = eval(input("enter a tuple: "))
+for i in n:
+    print(i, end=" ")
 
 """
 enter a tuple: (1,2,3,4,5,6,7,8)
@@ -56,9 +56,9 @@ enter a tuple: (1,2,3,4,5,6,7,8)
 """
 
 # 4. WAP to print all values in a set
-# n = eval(input("enter your set: "))
-# for i in n:
-#     print(i, end=" ")
+n = eval(input("enter your set: "))
+for i in n:
+    print(i, end=" ")
 
 """
 enter your set: {1,2,3,4,5}
@@ -66,9 +66,9 @@ enter your set: {1,2,3,4,5}
 """
 
 # 5. WAP to print all keys in dictionary
-# n = eval(input("enter your dictionary: "))
-# for i in n:
-#     print(i, end=" ")
+n = eval(input("enter your dictionary: "))
+for i in n:
+    print(i, end=" ")
 
 """
 enter your dictionary: {'a':1,'b':2}
@@ -76,9 +76,9 @@ a b
 """
 
 # 6. WAP to print all values in dictionary
-# n = eval(input("enter your dictionary: "))
-# for i in n.values():
-#     print(i, end=" ")
+n = eval(input("enter your dictionary: "))
+for i in n.values():
+    print(i, end=" ")
 
 """
 enter your dictionary: {'a':1,'b':2}
@@ -86,9 +86,9 @@ enter your dictionary: {'a':1,'b':2}
 """
 
 # 7. WAP to print key-value pairs in dictionary
-# n = eval(input("enter your dictionary: "))
-# for i in n.items():
-#     print(i, end=" ")
+n = eval(input("enter your dictionary: "))
+for i in n.items():
+    print(i, end=" ")
 
 """
 enter your dictionary: {'a':1,'b':2}
@@ -96,12 +96,12 @@ enter your dictionary: {'a':1,'b':2}
 """
 
 # 8. WAP to count vowels in string
-# n = input("enter a string: ")
-# count = 0
-# for i in n:
-#     if i in "aeiouAEIOU":
-#         count += 1
-# print(count)
+n = input("enter a string: ")
+count = 0
+for i in n:
+    if i in "aeiouAEIOU":
+        count += 1
+print(count)
 
 """
 enter a string: hello
@@ -109,12 +109,12 @@ enter a string: hello
 """
 
 # 9. WAP to count consonants in string
-# n = input("enter a string: ")
-# count = 0
-# for i in n:
-#     if i not in "aeiouAEIOU":
-#         count += 1
-# print(count)
+n = input("enter a string: ")
+count = 0
+for i in n:
+    if i not in "aeiouAEIOU":
+        count += 1
+print(count)
 
 """
 enter a string: hello
@@ -122,12 +122,12 @@ enter a string: hello
 """
 
 # 10. WAP to count uppercase letters in string
-# n = input("enter a string: ")
-# count = 0
-# for i in n:
-#     if i.isupper():
-#         count += 1
-# print(count)
+n = input("enter a string: ")
+count = 0
+for i in n:
+    if i.isupper():
+        count += 1
+print(count)
 
 """
 enter a string: HeLLo
@@ -135,12 +135,12 @@ enter a string: HeLLo
 """
 
 # 11. WAP to count lowercase letters in string
-# n = input("enter a string: ")
-# count = 0
-# for i in n:
-#     if i.islower():
-#         count += 1
-# print(count)
+n = input("enter a string: ")
+count = 0
+for i in n:
+    if i.islower():
+        count += 1
+print(count)
 
 """
 enter a string: hello
@@ -148,12 +148,12 @@ enter a string: hello
 """
 
 # # 12. WAP to count digits in string
-# n = input("enter a string: ")
-# count = 0
-# for i in n:
-#     if i.isdigit():
-#         count += 1
-# print(count)
+n = input("enter a string: ")
+count = 0
+for i in n:
+    if i.isdigit():
+        count += 1
+print(count)
 
 """
 enter a string: h1l2l3o4
@@ -161,10 +161,10 @@ enter a string: h1l2l3o4
 """
 
 # 13. WAP to print even numbers from list
-# lst = eval(input("enter a list: "))
-# for i in lst:
-#     if i % 2 == 0:
-#         print(i, end=" ")
+lst = eval(input("enter a list: "))
+for i in lst:
+    if i % 2 == 0:
+        print(i, end=" ")
 
 """
 enter a list: [1,2,3,4,5,6]
@@ -172,21 +172,21 @@ enter a list: [1,2,3,4,5,6]
 """
 
 # 14. WAP to print odd numbers from list
-# lst = eval(input("enter a list: "))
-# for i in lst:
-#     if i % 2 != 0:
-#         print(i, end=" ")
+lst = eval(input("enter a list: "))
+for i in lst:
+    if i % 2 != 0:
+        print(i, end=" ")
 
 """
 enter a list: [1,2,3,4,5,6]
 1 3 5
 """
 # 15. WAP to find sum of list elements
-# lst = eval(input("enter a list: "))
-# sum = 0
-# for i in lst:
-#     sum += i
-# print(sum)
+lst = eval(input("enter a list: "))
+sum = 0
+for i in lst:
+    sum += i
+print(sum)
 
 """
 enter a list: [1,2,3]
@@ -194,11 +194,11 @@ enter a list: [1,2,3]
 """
 
 # 16. WAP to find product of list elements
-# lst = eval(input("enter a list: "))
-# prod = 1
-# for i in lst:
-#     prod *= i
-# print(prod)
+lst = eval(input("enter a list: "))
+prod = 1
+for i in lst:
+    prod *= i
+print(prod)
 
 """
 enter a list: [1,2,3]
@@ -206,13 +206,13 @@ enter a list: [1,2,3]
 """
 
 # 17. WAP to find largest element in list
-# lst = eval(input("enter a list: "))
-# j = lst[0]
-# for i in lst:
-#     if i > j:
-#         j = i
+lst = eval(input("enter a list: "))
+j = lst[0]
+for i in lst:
+    if i > j:
+        j = i
 
-# print(j)
+print(j)
 
 """
 enter a list: [1,2,3,4,5]
@@ -227,44 +227,44 @@ enter a list: [1,2,3,4,5]
 """
 
 # 19. WAP to create list of squares
-# n = int(input("enter the range: "))
-# lst = []
-# for i in range(n + 1):
-#     lst.append(i**2)
-# print(lst)
+n = int(input("enter the range: "))
+lst = []
+for i in range(n + 1):
+    lst.append(i**2)
+print(lst)
 
 """
 enter the range: 10
 [0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
 """
 
-# lst1 = eval(input("enter a list: "))
-# lst2 = []
-# for i in lst1:
-#     lst2.append(i**2)
-# print(lst2)
+lst1 = eval(input("enter a list: "))
+lst2 = []
+for i in lst1:
+    lst2.append(i**2)
+print(lst2)
 
 """
 enter a list: [1,2,3,4,5]
 [1, 4, 9, 16, 25]
 """
 # 20. WAP to create list of cubes
-# n = int(input("enter the range: "))
-# lst = []
-# for i in range(n + 1):
-#     lst.append(i**3)
-# print(lst)
+n = int(input("enter the range: "))
+lst = []
+for i in range(n + 1):
+    lst.append(i**3)
+print(lst)
 
 """
 enter the range: 15
 [0, 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728, 2197, 2744, 3375]
 """
 
-# lst1 = eval(input("enter a list: "))
-# lst2 = []
-# for i in lst1:
-#     lst2.append(i**3)
-# print(lst2)
+lst1 = eval(input("enter a list: "))
+lst2 = []
+for i in lst1:
+    lst2.append(i**3)
+print(lst2)
 
 """
 enter a list: [1, 2, 3, 4, 5]
@@ -272,11 +272,11 @@ enter a list: [1, 2, 3, 4, 5]
 """
 
 # 21. WAP to reverse string using loop
-# n = input("enter a string: ")
-# m = ""
-# for i in n:
-#     m = n[::-1]
-# print(m)
+n = input("enter a string: ")
+m = ""
+for i in n:
+    m = n[::-1]
+print(m)
 
 """
 enter a string: hello
@@ -284,14 +284,14 @@ olleh
 """
 
 # 22. WAP to create frequency dictionary of characters
-# s = input("enter a string: ")
-# dict = {}
-# for i in s:
-#     if i in dict:
-#         dict[i] += 1
-#     else:
-#         dict[i] = 1
-# print(dict)
+s = input("enter a string: ")
+dict = {}
+for i in s:
+    if i in dict:
+        dict[i] += 1
+    else:
+        dict[i] = 1
+print(dict)
 
 """
 enter a string: hello  
@@ -299,12 +299,12 @@ enter a string: hello
 """
 
 # 23. WAP to remove spaces from string
-# n = input("enter a string: ")
-# res = ""
-# for i in n:
-#     if i != " ":
-#         res += i
-# print(res)
+n = input("enter a string: ")
+res = ""
+for i in n:
+    if i != " ":
+        res += i
+print(res)
 
 """
 enter a string: h e l l o
@@ -312,11 +312,11 @@ hello
 """
 
 # 24. WAP to print palindrome characters matching
-# s = input("enter a string: ")
-# r = s[::-1]
-# for i in range(len(s)):
-#     if s[i] == r[i]:
-#         print(s[i], end=" ")
+s = input("enter a string: ")
+r = s[::-1]
+for i in range(len(s)):
+    if s[i] == r[i]:
+        print(s[i], end=" ")
 
 """
 enter a string: madam
@@ -324,12 +324,12 @@ m a d a m
 """
 
 # 25. WAP to count special characters in string
-# s = input("enter a string: ")
-# count = 0
-# for i in s:
-#     if not i.isalnum():
-#         count += 1
-# print(count)
+s = input("enter a string: ")
+count = 0
+for i in s:
+    if not i.isalnum():
+        count += 1
+print(count)
 
 
 """
@@ -354,36 +354,36 @@ enter a string: hello
 
 
 # 26. WAP to print numbers from 1 to 10
-# n = 10
-# for i in range(1, n + 1):
-#     print(i, end=" ")
+n = 10
+for i in range(1, n + 1):
+    print(i, end=" ")
 
 """
 1 2 3 4 5 6 7 8 9 10
 """
 
 # 27. WAP to print numbers from 10 to 1
-# for i in range(10, 0, -1):
-#     print(i, end=" ")
+for i in range(10, 0, -1):
+    print(i, end=" ")
 
 """
 10 9 8 7 6 5 4 3 2 1
 """
 
 # 28. WAP to print even numbers from 1 to 100
-# for i in range(1, 101):
-#     if i % 2 == 0:
-#         print(i, end=" ")
+for i in range(1, 101):
+    if i % 2 == 0:
+        print(i, end=" ")
 
 """
 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50 52 54 56 58 60 62 64 66 68 70 72 74 76 78 80 82 84 86 88 90 92 94 96 98 100
 """
 
 # 29. WAP to print odd numbers from 1 to n
-# n = int(input("enter a number: "))
-# for i in range(1, n + 1):
-#     if i % 2 != 0:
-#         print(i, end=" ")
+n = int(input("enter a number: "))
+for i in range(1, n + 1):
+    if i % 2 != 0:
+        print(i, end=" ")
 
 """
 enter a number: 10
@@ -391,9 +391,9 @@ enter a number: 10
 """
 
 # 30. WAP to print multiplication table
-# n = int(input("enter a number: "))
-# for i in range(1, n + 1):
-#     print(f"{n} * {i} = {i * n}")
+n = int(input("enter a number: "))
+for i in range(1, n + 1):
+    print(f"{n} * {i} = {i * n}")
 
 """
 enter a number: 15
@@ -415,12 +415,12 @@ enter a number: 15
 """
 
 # 31. WAP to print multiplication tables from 1 to 10
-# for i in range(1, 11):
-#     print("Table of", i)
-#     print()
-#     for j in range(1, 11):
-#         print(f"{i} * {j} = {i * j}")
-#     print()
+for i in range(1, 11):
+    print("Table of", i)
+    print()
+    for j in range(1, 11):
+        print(f"{i} * {j} = {i * j}")
+    print()
 
 """
 Table of 1
@@ -555,9 +555,9 @@ Table of 10
 """
 
 # 32. WAP to print squares from 1 to n
-# n = int(input("enter a number: "))
-# for i in range(1, n + 1):
-#     print(i**2, end=" ")
+n = int(input("enter a number: "))
+for i in range(1, n + 1):
+    print(i**2, end=" ")
 
 """
 enter a number: 5
@@ -565,9 +565,9 @@ enter a number: 5
 """
 
 # 33. WAP to print cubes from 1 to n
-# n = int(input("enter a number: "))
-# for i in range(1, n + 1):
-#     print(i**3, end=" ")
+n = int(input("enter a number: "))
+for i in range(1, n + 1):
+    print(i**3, end=" ")
 
 """
 enter a number: 9
@@ -575,11 +575,11 @@ enter a number: 9
 """
 
 # 34. WAP to print factorial of number
-# n = int(input("enter a number: "))
-# fact = 1
-# for i in range(1, n + 1):
-#     fact = fact * i
-# print(f"{n}! = {fact}")
+n = int(input("enter a number: "))
+fact = 1
+for i in range(1, n + 1):
+    fact = fact * i
+print(f"{n}! = {fact}")
 
 """
 enter a number: 5
@@ -587,15 +587,15 @@ enter a number: 5
 """
 
 # 35. WAP to print Fibonacci series
-# n = int(input("enter a number: "))
-# a = 0
-# b = 1
-# print(a, b, end=" ")
-# for i in range(1, n + 2):
-#     c = a + b
-#     print(c, end=" ")
-#     a = b
-#     b = c
+n = int(input("enter a number: "))
+a = 0
+b = 1
+print(a, b, end=" ")
+for i in range(1, n + 2):
+    c = a + b
+    print(c, end=" ")
+    a = b
+    b = c
 
 """
 enter a number: 10
@@ -603,9 +603,9 @@ enter a number: 10
 """
 
 # 36. WAP to print star pattern
-# n = int(input("enter number of rows: "))
-# for i in range(n):
-#     print("* " * n)
+n = int(input("enter number of rows: "))
+for i in range(n):
+    print("* " * n)
 
 """
 enter number of rows: 5
@@ -617,9 +617,9 @@ enter number of rows: 5
 """
 
 # 37. WAP to print reverse star pattern
-# n = int(input("enter number of rows: "))
-# for i in range(n, 0, -1):
-#     print("* " * i)
+n = int(input("enter number of rows: "))
+for i in range(n, 0, -1):
+    print("* " * i)
 
 """
 enter number of rows: 5
@@ -631,9 +631,9 @@ enter number of rows: 5
 """
 
 # 38. WAP to print right angle triangle pattern
-# n = int(input("enter number of rows: "))
-# for i in range(1, n + 1):
-#     print("* " * i)
+n = int(input("enter number of rows: "))
+for i in range(1, n + 1):
+    print("* " * i)
 
 """
 enter number of rows: 5
@@ -645,14 +645,14 @@ enter number of rows: 5
 """
 
 # 39. WAP to print alphabet pattern
-# n = int(input("enter number of rows: "))
-# ch = 65
-# for i in range(1, n + 1):
-#     for j in range(i):
-#         print(chr(ch), end=" ")
-#         ch += 1
+n = int(input("enter number of rows: "))
+ch = 65
+for i in range(1, n + 1):
+    for j in range(i):
+        print(chr(ch), end=" ")
+        ch += 1
 
-#     print()
+    print()
 
 """
 enter number of rows: 5
@@ -664,8 +664,8 @@ K L M N O
 """
 
 # 40. WAP to print ASCII values A-Z
-# for i in range(65, 91):
-#     print(chr(i), "=", i)
+for i in range(65, 91):
+    print(chr(i), "=", i)
 
 """
 A = 65
@@ -697,8 +697,8 @@ Z = 90
 """
 
 # 41. WAP to print ASCII values a-z
-# for i in range(97, 123):
-#     print(chr(i), "=", i)
+for i in range(97, 123):
+    print(chr(i), "=", i)
 
 """
 a = 97
@@ -730,10 +730,10 @@ z = 122
 """
 
 # 42. WAP to print divisors of number
-# n = int(input("enter a number: "))
-# for i in range(1, n + 1):
-#     if n % i == 0:
-#         print(i, end=" ")
+n = int(input("enter a number: "))
+for i in range(1, n + 1):
+    if n % i == 0:
+        print(i, end=" ")
 
 """
 enter a number: 10
@@ -741,17 +741,17 @@ enter a number: 10
 """
 
 # 43. WAP to check prime number
-# n = int(input("enter a number: "))
-# if n > 1:
-#     for i in range(2, n):
-#         if n % i == 0:
-#             print("not a prime number")
-#             break
-#     else:
-#         print("prime number")
+n = int(input("enter a number: "))
+if n > 1:
+    for i in range(2, n):
+        if n % i == 0:
+            print("not a prime number")
+            break
+    else:
+        print("prime number")
 
-# else:
-#     print("not a prime number")
+else:
+    print("not a prime number")
 
 """
 enter a number: 3
@@ -762,18 +762,18 @@ not a prime number
 """
 
 # 44. WAP to print prime numbers from 1 to n
-# n = int(input("Enter your number: "))
+n = int(input("Enter your number: "))
 
-# for i in range(2, n + 1):
-#     is_prime = True
+for i in range(2, n + 1):
+    is_prime = True
 
-#     for j in range(2, i):
-#         if i % j == 0:
-#             is_prime = False
-#             break
+    for j in range(2, i):
+        if i % j == 0:
+            is_prime = False
+            break
 
-#     if is_prime:
-#         print(i, end=" ")
+    if is_prime:
+        print(i, end=" ")
 
 """
 Enter your number: 10
@@ -781,18 +781,18 @@ Enter your number: 10
 """
 
 # 45. WAP to print Armstrong numbers from 1 to n
-# n = int(input("enter range: "))
+n = int(input("enter range: "))
 
-# for i in range(1, n + 1):
-#     temp = i
-#     digits = len(str(i))
-#     total = 0
+for i in range(1, n + 1):
+    temp = i
+    digits = len(str(i))
+    total = 0
 
-#     for j in str(i):
-#         total += int(j) ** digits
+    for j in str(i):
+        total += int(j) ** digits
 
-#     if total == temp:
-#         print(i, end=" ")
+    if total == temp:
+        print(i, end=" ")
 
 """
 enter range: 100 
@@ -800,17 +800,17 @@ enter range: 100
 """
 
 # 46. WAP to print perfect numbers from 1 to n
-# n = int(input("enter range: "))
+n = int(input("enter range: "))
 
-# for i in range(1, n + 1):
-#     total = 0
+for i in range(1, n + 1):
+    total = 0
 
-#     for j in range(1, i):
-#         if i % j == 0:
-#             total += j
+    for j in range(1, i):
+        if i % j == 0:
+            total += j
 
-#     if total == i:
-#         print(i, end=" ")
+    if total == i:
+        print(i, end=" ")
 
 """
 enter range: 100
@@ -818,22 +818,22 @@ enter range: 100
 """
 
 # 47. WAP to print strong numbers from 1 to n
-# n = int(input("enter range: "))
+n = int(input("enter range: "))
 
-# for i in range(1, n + 1):
-#     temp = i
-#     total = 0
+for i in range(1, n + 1):
+    temp = i
+    total = 0
 
-#     for j in str(i):
-#         fact = 1
+    for j in str(i):
+        fact = 1
 
-#         for k in range(1, int(j) + 1):
-#             fact *= k
+        for k in range(1, int(j) + 1):
+            fact *= k
 
-#         total += fact
+        total += fact
 
-#     if total == temp:
-#         print(i, end=" ")
+    if total == temp:
+        print(i, end=" ")
 
 """
 enter range: 100
@@ -841,11 +841,11 @@ enter range: 100
 """
 
 # 48. WAP to print palindrome numbers from 1 to n
-# n = int(input("enter range: "))
+n = int(input("enter range: "))
 
-# for i in range(1, n + 1):
-#     if str(i) == str(i)[::-1]:
-#         print(i, end=" ")
+for i in range(1, n + 1):
+    if str(i) == str(i)[::-1]:
+        print(i, end=" ")
 
 """
 enter range: 500 
@@ -853,12 +853,12 @@ enter range: 500
 """
 
 # 49. WAP to print leap years between ranges
-# start = int(input("enter start year: "))
-# end = int(input("enter end year: "))
+start = int(input("enter start year: "))
+end = int(input("enter end year: "))
 
-# for i in range(start, end + 1):
-#     if (i % 4 == 0 and i % 100 != 0) or (i % 400 == 0):
-#         print(i, end=" ")
+for i in range(start, end + 1):
+    if (i % 4 == 0 and i % 100 != 0) or (i % 400 == 0):
+        print(i, end=" ")
 
 """
 enter start year: 1900
@@ -867,10 +867,10 @@ enter end year: 3000
 """
 
 # 50. WAP to print tables in reverse order
-# n = int(input("enter number: "))
+n = int(input("enter number: "))
 
-# for i in range(10, 0, -1):
-#     print(f"{n} x {i} = {n * i}")
+for i in range(10, 0, -1):
+    print(f"{n} x {i} = {n * i}")
 
 """
 enter number: 15
@@ -900,9 +900,9 @@ enter number: 15
 
 
 # 51. WAP to print index and element from list
-# lst = eval(input("enter a list: "))
-# for i, j in enumerate(lst):
-#     print(i, j)
+lst = eval(input("enter a list: "))
+for i, j in enumerate(lst):
+    print(i, j)
 
 """
 enter a list: [1,2,3,4,5]
@@ -913,9 +913,9 @@ enter a list: [1,2,3,4,5]
 4 5
 """
 
-# lst = eval(input("enter a list: "))
-# for i in enumerate(lst):
-#     print(i)
+lst = eval(input("enter a list: "))
+for i in enumerate(lst):
+    print(i)
 
 """
 enter a list: [1,2,3,4,5]
@@ -927,9 +927,9 @@ enter a list: [1,2,3,4,5]
 """
 
 # 52. WAP to print index and character from string
-# s = input("enter a string: ")
-# for i, j in enumerate(s):
-#     print(i, j)
+s = input("enter a string: ")
+for i, j in enumerate(s):
+    print(i, j)
 
 """
 enter a string: hello
@@ -941,10 +941,10 @@ enter a string: hello
 """
 
 # 53. WAP to print even index characters
-# s = input("enter a string: ")
-# for i, j in enumerate(s):
-#     if i % 2 == 0:
-#         print(j)
+s = input("enter a string: ")
+for i, j in enumerate(s):
+    if i % 2 == 0:
+        print(j)
 
 """
 enter a string: hello python
@@ -957,20 +957,20 @@ o
 """
 
 # 54. WAP to print odd index characters
-# s = input("enter a string: ")
-# for i, j in enumerate(s):
-#     if i % 2 != 0:
-#         print(j, end=" ")
+s = input("enter a string: ")
+for i, j in enumerate(s):
+    if i % 2 != 0:
+        print(j, end=" ")
 """
 enter a string: NeerajKumar
 e r j u a
 """
 
 # 55. WAP to find index of vowels
-# s = input("enter a string: ")
-# for i, j in enumerate(s):
-#     if j in "aeiouAEIOU":
-#         print(i, end=" ")
+s = input("enter a string: ")
+for i, j in enumerate(s):
+    if j in "aeiouAEIOU":
+        print(i, end=" ")
 
 """
 enter a string: hello world
@@ -978,11 +978,11 @@ enter a string: hello world
 """
 
 # 56. WAP to create dictionary with index and value
-# lst = eval(input(("enter a list: ")))
-# d = {}
-# for i, j in enumerate(lst):
-#     d[i] = j
-# print(d)
+lst = eval(input(("enter a list: ")))
+d = {}
+for i, j in enumerate(lst):
+    d[i] = j
+print(d)
 
 """
 enter a list: [1,2,'hello',[1,2,3],(100,99,98),{11,22,33}]
@@ -990,10 +990,10 @@ enter a list: [1,2,'hello',[1,2,3],(100,99,98),{11,22,33}]
 """
 
 # 57. WAP to print elements greater than index
-# lst = eval(input("enter a list: "))
-# for i, j in enumerate(lst):
-#     if j > i:
-#         print(j, end=" ")
+lst = eval(input("enter a list: "))
+for i, j in enumerate(lst):
+    if j > i:
+        print(j, end=" ")
 
 """
 enter a list: [0,2,1,5,3,8]
@@ -1001,11 +1001,11 @@ enter a list: [0,2,1,5,3,8]
 """
 
 # 58. WAP to replace even index values with square
-# lst = eval(input("enter a list: "))
-# for i, j in enumerate(lst):
-#     if i % 2 == 0:
-#         lst[i] = j ** 2
-# print(lst)
+lst = eval(input("enter a list: "))
+for i, j in enumerate(lst):
+    if i % 2 == 0:
+        lst[i] = j ** 2
+print(lst)
 
 """
 enter a list: [1,2,3,4,5]
@@ -1013,10 +1013,10 @@ enter a list: [1,2,3,4,5]
 """
 
 # 59. WAP to print index positions of spaces
-# s = input("enter a string: ")
-# for i, j in enumerate(s):
-#     if j == " ":
-#         print(i, end=" ")
+s = input("enter a string: ")
+for i, j in enumerate(s):
+    if j == " ":
+        print(i, end=" ")
 
 """
 enter a string: hello world python
@@ -1024,12 +1024,12 @@ enter a string: hello world python
 """
 
 # 60. WAP to count indexes containing vowels
-# s = input("enter a string: ")
-# count = 0
-# for i, j in enumerate(s):
-#     if j.lower() in "aeiou":
-#         count += 1
-# print(count)
+s = input("enter a string: ")
+count = 0
+for i, j in enumerate(s):
+    if j.lower() in "aeiou":
+        count += 1
+print(count)
 
 """
 enter a string: education
@@ -1037,10 +1037,10 @@ enter a string: education
 """
 
 # 61. WAP to print indexes divisible by 3
-# lst = eval(input("enter a list: "))
-# for i, j in enumerate(lst):
-#     if i % 3 == 0:
-#         print(i, end=" ")
+lst = eval(input("enter a list: "))
+for i, j in enumerate(lst):
+    if i % 3 == 0:
+        print(i, end=" ")
 
 """
 enter a list: [10,20,30,40,50,60,70]
@@ -1048,9 +1048,9 @@ enter a list: [10,20,30,40,50,60,70]
 """
 
 # 62. WAP to reverse indexes and values
-# lst = eval(input("enter a list: "))
-# for i, j in reversed(list(enumerate(lst))):
-#     print(i, j)
+lst = eval(input("enter a list: "))
+for i, j in reversed(list(enumerate(lst))):
+    print(i, j)
 
 """
 enter a list: [10,20,30,40]
@@ -1061,11 +1061,11 @@ enter a list: [10,20,30,40]
 """
 
 # 63. WAP to create tuple of index and word
-# lst = input("enter words: ").split()
-# res = []
-# for i, j in enumerate(lst):
-#     res.append((i, j))
-# print(tuple(res))
+lst = input("enter words: ").split()
+res = []
+for i, j in enumerate(lst):
+    res.append((i, j))
+print(tuple(res))
 
 """
 enter words: python java sql html
@@ -1073,15 +1073,15 @@ enter words: python java sql html
 """
 
 # 64. WAP to print elements whose index is prime
-# lst = eval(input("enter a list: "))
-# for i, j in enumerate(lst):
+lst = eval(input("enter a list: "))
+for i, j in enumerate(lst):
 
-#     if i > 1:
-#         for k in range(2, i):
-#             if i % k == 0:
-#                 break
-#         else:
-#             print(j, end=" ")
+    if i > 1:
+        for k in range(2, i):
+            if i % k == 0:
+                break
+        else:
+            print(j, end=" ")
 
 """
 enter a list: [10,20,30,40,50,60,70]
@@ -1089,9 +1089,9 @@ enter a list: [10,20,30,40,50,60,70]
 """
 
 # 65. WAP to print characters with ASCII values
-# s = input("enter a string: ")
-# for i, j in enumerate(s):
-#     print(j, ord(j))
+s = input("enter a string: ")
+for i, j in enumerate(s):
+    print(j, ord(j))
 
 """
 enter a string: ABC
@@ -1115,98 +1115,98 @@ C 67
 
 
 # 66. WAP to add elements of two lists
-# lst1 = [1, 2, 3, 4, 5]
-# lst2 = [6, 7, 8, 9, 10]
-# res = []
-# for a, b in zip(lst1, lst2):
-#     res.append(a + b)
-# print(res)
+lst1 = [1, 2, 3, 4, 5]
+lst2 = [6, 7, 8, 9, 10]
+res = []
+for a, b in zip(lst1, lst2):
+    res.append(a + b)
+print(res)
 
 """
 [7, 9, 11, 13, 15]
 """
 
 # 67. WAP to multiply elements of two lists
-# lst1 = [1, 2, 3, 4, 5]
-# lst2 = [6, 7, 8, 9, 10]
-# res = []
-# for a, b in zip(lst1, lst2):
-#     res.append(a * b)
-# print(res)
+lst1 = [1, 2, 3, 4, 5]
+lst2 = [6, 7, 8, 9, 10]
+res = []
+for a, b in zip(lst1, lst2):
+    res.append(a * b)
+print(res)
 
 """
 [6, 14, 24, 36, 50]
 """
 
 # 68. WAP to combine names and marks
-# names = ["anand", "neeraj", "john", "abdul", "ramya"]
-# marks = [85, 80, 76, 35, 59, 15]
-# d = {}
-# for a, b in zip(names, marks):
-#     d[a] = b
-# print(d)
+names = ["anand", "neeraj", "john", "abdul", "ramya"]
+marks = [85, 80, 76, 35, 59, 15]
+d = {}
+for a, b in zip(names, marks):
+    d[a] = b
+print(d)
 
 """
 {'anand': 85, 'neeraj': 80, 'john': 76, 'abdul': 35, 'ramya': 59}
 """
 
 # 69. WAP to create dictionary from two lists
-# lst1 = [1, 2, 3, 4, 5]
-# lst2 = ["apple", "banana", "orange", "pineapple"]
-# d = {}
-# for a, b in zip(lst1, lst2):
-#     d[a] = b
-# print(d)
+lst1 = [1, 2, 3, 4, 5]
+lst2 = ["apple", "banana", "orange", "pineapple"]
+d = {}
+for a, b in zip(lst1, lst2):
+    d[a] = b
+print(d)
 
 """
 {1: 'apple', 2: 'banana', 3: 'orange', 4: 'pineapple'}
 """
 
 # 70. WAP to print bigger value among pairs
-# lst1 = [10, 20, 30, 40]
-# lst2 = [20, 30, 40, 50, 60]
-# for a, b in zip(lst1, lst2):
-#     if a > b:
-#         print(a, end=" ")
-#     else:
-#         print(b, end=" ")
+lst1 = [10, 20, 30, 40]
+lst2 = [20, 30, 40, 50, 60]
+for a, b in zip(lst1, lst2):
+    if a > b:
+        print(a, end=" ")
+    else:
+        print(b, end=" ")
 
 """
 20 30 40 50
 """
 
 # 71. WAP to print smaller value among pairs
-# lst1 = [10, 20, 30, 40]
-# lst2 = [20, 30, 40, 50, 60]
-# for a, b in zip(lst1, lst2):
-#     if a < b:
-#         print(a, end=" ")
-#     else:
-#         print(b, end=" ")
+lst1 = [10, 20, 30, 40]
+lst2 = [20, 30, 40, 50, 60]
+for a, b in zip(lst1, lst2):
+    if a < b:
+        print(a, end=" ")
+    else:
+        print(b, end=" ")
 
 """
 10 20 30 40 
 """
 
 # 72. WAP to concatenate strings from two lists
-# lst1 = ["py", "ja", "c"]
-# lst2 = ["thon", "va"]
-# res = []
-# for i, j in zip(lst1, lst2):
-#     res.append(i + j)
-# print(res)
+lst1 = ["py", "ja", "c"]
+lst2 = ["thon", "va"]
+res = []
+for i, j in zip(lst1, lst2):
+    res.append(i + j)
+print(res)
 
 """
 ['python', 'java']
 """
 
-# lst1 = [1, 2, 3, 4]
-# lst2 = [1, 5, 3, 8]
-# for a, b in zip(lst1, lst2):
-#     if a == b:
-#         print(a, "same")
-#     else:
-#         print(a, b, "different")
+lst1 = [1, 2, 3, 4]
+lst2 = [1, 5, 3, 8]
+for a, b in zip(lst1, lst2):
+    if a == b:
+        print(a, "same")
+    else:
+        print(a, b, "different")
 
 """
 1 same
@@ -1216,24 +1216,24 @@ C 67
 """
 
 # 74. WAP to count matching elements
-# lst1 = [1, 2, 3, 4]
-# lst2 = [1, 5, 3, 8]
-# count = 0
-# for a, b in zip(lst1, lst2):
-#     if a == b:
-#         count += 1
-# print(count)
+lst1 = [1, 2, 3, 4]
+lst2 = [1, 5, 3, 8]
+count = 0
+for a, b in zip(lst1, lst2):
+    if a == b:
+        count += 1
+print(count)
 
 """
 2
 """
 # 75. WAP to merge tuple elements
-# t1 = (1, 2, 3)
-# t2 = (4, 5, 6)
-# res = ()
-# for a, b in zip(t1, t2):
-#     res += (a, b)
-# print(res)
+t1 = (1, 2, 3)
+t2 = (4, 5, 6)
+res = ()
+for a, b in zip(t1, t2):
+    res += (a, b)
+print(res)
 
 """
 (1, 4, 2, 5, 3, 6)
@@ -1241,10 +1241,10 @@ C 67
 
 
 # 76. WAP to print student name with grade
-# names = ["ram", "sam", "tom"]
-# grades = ["A", "B", "A+"]
-# for a, b in zip(names, grades):
-#     print(a, ":", b)
+names = ["ram", "sam", "tom"]
+grades = ["A", "B", "A+"]
+for a, b in zip(names, grades):
+    print(a, ":", b)
 
 """
 ram : A
@@ -1254,12 +1254,12 @@ tom : A+
 
 
 # 77. WAP to create list of tuples
-# lst1 = [1, 2, 3]
-# lst2 = ["a", "b", "c"]
-# res = []
-# for a, b in zip(lst1, lst2):
-#     res.append((a, b))
-# print(res)
+lst1 = [1, 2, 3]
+lst2 = ["a", "b", "c"]
+res = []
+for a, b in zip(lst1, lst2):
+    res.append((a, b))
+print(res)
 
 """
 [(1, 'a'), (2, 'b'), (3, 'c')]
@@ -1267,14 +1267,14 @@ tom : A+
 
 
 # 78. WAP to unzip list of tuples
-# lst = [(1, 'a'), (2, 'b'), (3, 'c')]
-# lst1 = []
-# lst2 = []
-# for a, b in lst:
-#     lst1.append(a)
-#     lst2.append(b)
-# print(lst1)
-# print(lst2)
+lst = [(1, 'a'), (2, 'b'), (3, 'c')]
+lst1 = []
+lst2 = []
+for a, b in lst:
+    lst1.append(a)
+    lst2.append(b)
+print(lst1)
+print(lst2)
 
 """
 [1, 2, 3]
@@ -1283,10 +1283,10 @@ tom : A+
 
 
 # 79. WAP to print sum of pair values
-# lst1 = [1, 2, 3]
-# lst2 = [4, 5, 6]
-# for a, b in zip(lst1, lst2):
-#     print(a + b, end=" ")
+lst1 = [1, 2, 3]
+lst2 = [4, 5, 6]
+for a, b in zip(lst1, lst2):
+    print(a + b, end=" ")
 
 """
 5 7 9
@@ -1294,10 +1294,10 @@ tom : A+
 
 
 # 80. WAP to print product of pair values
-# lst1 = [1, 2, 3]
-# lst2 = [4, 5, 6]
-# for a, b in zip(lst1, lst2):
-#     print(a * b, end=" ")
+lst1 = [1, 2, 3]
+lst2 = [4, 5, 6]
+for a, b in zip(lst1, lst2):
+    print(a * b, end=" ")
 
 """
 4 10 18
@@ -1305,12 +1305,12 @@ tom : A+
 
 
 # 81. WAP to combine keys and values into dictionary
-# keys = ["a", "b", "c"]
-# values = [100, 200, 300]
-# d = {}
-# for a, b in zip(keys, values):
-#     d[a] = b
-# print(d)
+keys = ["a", "b", "c"]
+values = [100, 200, 300]
+d = {}
+for a, b in zip(keys, values):
+    d[a] = b
+print(d)
 
 """
 {'a': 100, 'b': 200, 'c': 300}
@@ -1318,13 +1318,13 @@ tom : A+
 
 
 # 82. WAP to compare characters of two strings
-# s1 = "python"
-# s2 = "pythxx"
-# for a, b in zip(s1, s2):
-#     if a == b:
-#         print(a, "same")
-#     else:
-#         print(a, b, "different")
+s1 = "python"
+s2 = "pythxx"
+for a, b in zip(s1, s2):
+    if a == b:
+        print(a, "same")
+    else:
+        print(a, b, "different")
 
 """
 p same
@@ -1337,17 +1337,17 @@ n x different
 
 
 # 83. WAP to create matrix addition using zip
-# m1 = [[1,2],[3,4]]
-# m2 = [[5,6],[7,8]]
+m1 = [[1,2],[3,4]]
+m2 = [[5,6],[7,8]]
 
-# for a, b in zip(m1, m2):
+for a, b in zip(m1, m2):
 
-#     row = []
+    row = []
 
-#     for x, y in zip(a, b):
-#         row.append(x + y)
+    for x, y in zip(a, b):
+        row.append(x + y)
 
-#     print(row)
+    print(row)
 
 """
 [6, 8]
@@ -1356,11 +1356,11 @@ n x different
 
 
 # 84. WAP to transpose matrix using zip
-# matrix = [[1,2,3],
-#           [4,5,6]]
+matrix = [[1,2,3],
+          [4,5,6]]
 
-# for i in zip(*matrix):
-#     print(list(i))
+for i in zip(*matrix):
+    print(list(i))
 
 """
 [1, 4]
@@ -1370,11 +1370,11 @@ n x different
 
 
 # 85. WAP to pair vowels and consonants
-# vowels = ['a', 'e', 'i']
-# consonants = ['b', 'c', 'd']
+vowels = ['a', 'e', 'i']
+consonants = ['b', 'c', 'd']
 
-# for a, b in zip(vowels, consonants):
-#     print((a, b))
+for a, b in zip(vowels, consonants):
+    print((a, b))
 
 """
 ('a', 'b')
@@ -1384,7 +1384,7 @@ n x different
 
 
 # =========================
-# ZIP_LONGEST()
+ZIP_LONGEST()
 # =========================
 
 # ┌──► for a, b in zip_longest():
@@ -1397,71 +1397,71 @@ n x different
 
 
 # # 86. WAP to combine unequal lists
-# lst1 = [1, 2, 3]
-# lst2 = [1, 2, 3, 4]
-# res = {}
-# for i, j in zip_longest(lst1, lst2):
-#     res[i] = j
-# print(res)
+lst1 = [1, 2, 3]
+lst2 = [1, 2, 3, 4]
+res = {}
+for i, j in zip_longest(lst1, lst2):
+    res[i] = j
+print(res)
 
 """
 {1: 1, 2: 2, 3: 3, None: 4}
 """
 
 # 87. WAP to merge strings of unequal length
-# s1 = "hello"
-# s2 = "qspiders"
-# res = {}
-# for i, j in zip_longest(s1, s2):
-#     res[i] = j
-# print(res)
+s1 = "hello"
+s2 = "qspiders"
+res = {}
+for i, j in zip_longest(s1, s2):
+    res[i] = j
+print(res)
 
 """
 {'h': 'q', 'e': 's', 'l': 'i', 'o': 'd', None: 's'}
 """
 
 # 88. WAP to create dictionary from unequal lists
-# lst1 = [1, 2, 3]
-# lst2 = [1, 2, 3, 4]
-# res = {}
-# for i, j in zip_longest(lst1, lst2):
-#     res[i] = j
-# print(res)
+lst1 = [1, 2, 3]
+lst2 = [1, 2, 3, 4]
+res = {}
+for i, j in zip_longest(lst1, lst2):
+    res[i] = j
+print(res)
 
 """
 {1: 1, 2: 2, 3: 3, None: 4}
 """
 # 89. WAP to replace missing values with 0
-# lst1 = [1, 2, 3, 4, 5]
-# lst2 = [6, 7, 8, 9]
-# d = {}
-# for i, j in zip_longest(lst1, lst2, fillvalue=0):
-#     d[i] = j
-# print(d)
+lst1 = [1, 2, 3, 4, 5]
+lst2 = [6, 7, 8, 9]
+d = {}
+for i, j in zip_longest(lst1, lst2, fillvalue=0):
+    d[i] = j
+print(d)
 
 """
 {1: 6, 2: 7, 3: 8, 4: 9, 5: 0}
 """
 
 # 90. WAP to replace missing values with '*'
-# from itertools import zip_longest
+from itertools import zip_longest
 
-# list1 = [1, 2, 3]
-# list2 = ["a", "b"]
+list1 = [1, 2, 3]
+list2 = ["a", "b"]
 
-# result = list(zip_longest(list1, list2, fillvalue="*"))
+result = list(zip_longest(list1, list2, fillvalue="*"))
 
-# print(result)
+print(result)
 
 """
 [(1, 'a'), (2, 'b'), (3, '*')]
 """
 
 # 91. WAP to print longest paired sequence
-# lst1 = [1, 2, 3]
-# lst2 = ["a", "b", "c"]
-# for i in zip_longest(lst1, lst2, fillvalue="*"):
-#     print(i)
+lst1 = [1, 2, 3]
+lst2 = ["a", "b", "c"]
+for i in zip_longest(lst1, lst2, fillvalue="*"):
+    print(i)
 
 """
 (1, 'a')
@@ -1470,13 +1470,13 @@ n x different
 """
 
 # 92. WAP to compare unequal tuples
-# t1 = (1, 2, 3)
-# t2 = (4, 5)
-# for i, j in itertools.zip_longest(t1, t2):
-#     if i == j:
-#         print("Even")
-#     else:
-#         print("Uneven")
+t1 = (1, 2, 3)
+t2 = (4, 5)
+for i, j in itertools.zip_longest(t1, t2):
+    if i == j:
+        print("Even")
+    else:
+        print("Uneven")
 
 """
 Uneven
@@ -1485,12 +1485,12 @@ Uneven
 """
 
 # 93. WAP to align names and marks
-# from itertools import zip_longest  # noqa: E402
+from itertools import zip_longest  # noqa: E402
 
-# names = ["Ram", "Sam", "John"]
-# marks = [85, 92]
-# for name, mark in zip_longest(names, marks, fillvalue="*"):
-#     print(name, mark)
+names = ["Ram", "Sam", "John"]
+marks = [85, 92]
+for name, mark in zip_longest(names, marks, fillvalue="*"):
+    print(name, mark)
 
 """
 Output:
@@ -1500,13 +1500,13 @@ John *
 """
 
 # 94. WAP to merge uneven matrices
-# from itertools import zip_longest  # noqa: E402
+from itertools import zip_longest  # noqa: E402
 
-# m1 = [[1, 2], [3, 4]]
-# m2 = [[5, 6]]
+m1 = [[1, 2], [3, 4]]
+m2 = [[5, 6]]
 
-# for row1, row2 in zip_longest(m1, m2, fillvalue=["*"]):
-#     print(row1, row2)
+for row1, row2 in zip_longest(m1, m2, fillvalue=["*"]):
+    print(row1, row2)
 
 """
 Output:
@@ -1514,12 +1514,12 @@ Output:
 [3, 4] ['*']
 """
 # 95. WAP to print missing positions
-# a = [10, 20, 30, 40]
-# b = [10, 20]
+a = [10, 20, 30, 40]
+b = [10, 20]
 
-# for index, (i, j) in enumerate(zip_longest(a, b, fillvalue="*")):
-#     if i == "*" or j == "*":
-#         print("Missing position:", index)
+for index, (i, j) in enumerate(zip_longest(a, b, fillvalue="*")):
+    if i == "*" or j == "*":
+        print("Missing position:", index)
 
 """
 Output:
@@ -1542,18 +1542,18 @@ Missing position: 3
 
 
 # 96. WAP to sort list in ascending order
-# lst = [9, 8, 7, 6, 4, 3, 2, 1]
-# for i in sorted(lst):
-#     print(i, end=" ")
+lst = [9, 8, 7, 6, 4, 3, 2, 1]
+for i in sorted(lst):
+    print(i, end=" ")
 
 """
 1 2 3 4 6 7 8 9
 """
 
 # 97. WAP to sort list in descending order
-# lst = [9, 8, 7, 6, 4, 3, 2, 1]
-# for i in sorted(lst, reverse=True):
-#     print(i, end=" ")
+lst = [9, 8, 7, 6, 4, 3, 2, 1]
+for i in sorted(lst, reverse=True):
+    print(i, end=" ")
 
 """
 9 8 7 6 4 3 2 1

@@ -7,10 +7,10 @@
 #           |----------------------|
 
 # 1. WAP to print 1 to 5 numbers using while loop.
-# n = 1
-# while n < 6:
-#     print(n)
-#     n += 1
+n = 1
+while n < 6:
+    print(n)
+    n += 1
 
 # 1 → 2 → 3 → 4 → 5
 # n += 1 → n = n + 1
@@ -25,10 +25,10 @@
 
 
 # 2. WAP to print 1 to 10 numbers using while loop.
-# n = 1
-# while n <= 10:
-#     print(n)
-#     n += 1
+n = 1
+while n <= 10:
+    print(n)
+    n += 1
 
 # 1 → 2 → 3 → ... → 10
 
@@ -47,10 +47,10 @@
 
 
 # 3. WAP to print hello python 5 times using while loop.
-# n = 1
-# while n < 6:
-#     print("hello python")
-#     n += 1
+n = 1
+while n < 6:
+    print("hello python")
+    n += 1
 
 # 1 → 2 → 3 → 4 → 5
 
@@ -64,10 +64,10 @@ hello python
 
 
 # 4. WAP to print numbers from 10 to 1 using while loop.
-# i = 10
-# while i > 0:
-#     print(i)
-#     i -= 1
+i = 10
+while i > 0:
+    print(i)
+    i -= 1
 
 # 10 → 9 → 8 → ... → 1
 # i -= 1 → i = i - 1
@@ -87,11 +87,11 @@ hello python
 
 
 #   5. WAP to print even numbers from 1 to 10 using while loop.
-# i = 1
-# while i < 11:
-#     if i % 2 == 0:
-#         print(i, end=" ")
-#     i += 1
+i = 1
+while i < 11:
+    if i % 2 == 0:
+        print(i, end=" ")
+    i += 1
 
 # %2 == 0 → even
 # 2 4 6 8 10
@@ -102,12 +102,12 @@ hello python
 
 
 #  : 6. WAP to print odd numbers from 1 to n using while loop.
-# n = int(input("enter a number: "))
-# i = 1
-# while i < n + 1:
-#     if i % 2 != 0:
-#         print(i, end=" ")
-#     i += 1
+n = int(input("enter a number: "))
+i = 1
+while i < n + 1:
+    if i % 2 != 0:
+        print(i, end=" ")
+    i += 1
 
 # %2 != 0 → odd
 # 1 3 5 7 ...
@@ -119,11 +119,11 @@ enter a number: 20
 
 
 #   7. WAP to print nth table using while loop.
-# n = int(input("enter a number: "))
-# i = 1
-# while i < n + 1:
-#     print(f"{n} * {i} = {i * n}")
-#     i += 1
+n = int(input("enter a number: "))
+i = 1
+while i < n + 1:
+    print(f"{n} * {i} = {i * n}")
+    i += 1
 
 # 15*1=15
 # 15*2=30
@@ -150,12 +150,12 @@ enter a number: 15
 
 
 #   8. WAP to reverse the given number without using type casting using while loop.
-# n = int(input("enter a number: "))
-# rev = 0
-# while n > 0:
-#     rev = rev * 10 + n % 10
-#     n = n // 10
-# print(rev)
+n = int(input("enter a number: "))
+rev = 0
+while n > 0:
+    rev = rev * 10 + n % 10
+    n = n // 10
+print(rev)
 
 # 0*10+6 = 6
 # 6*10+5 = 65
@@ -172,16 +172,16 @@ enter a number: 256
 
 
 #   9. WAP to check whether given number is palindrome or not using while loop.
-# n = int(input("enter a number: "))
-# temp = n
-# rev = 0
-# while n > 0:
-#     rev = rev * 10 + n % 10
-#     n = n // 10
-# if rev == temp:
-#     print("it is a palindrome")
-# else:
-#     print("not a palindrome")
+n = int(input("enter a number: "))
+temp = n
+rev = 0
+while n > 0:
+    rev = rev * 10 + n % 10
+    n = n // 10
+if rev == temp:
+    print("it is a palindrome")
+else:
+    print("not a palindrome")
 
 # 1*10 = 10
 # 10+2 = 12
@@ -198,11 +198,11 @@ not a palindrome
 
 
 #   10. WAP to traverse through a string using while loop.
-# st = input("enter a string: ")
-# i = 0
-# while len(st) > i:
-#     print(st[i])
-#     i += 1
+st = input("enter a string: ")
+i = 0
+while len(st) > i:
+    print(st[i])
+    i += 1
 
 # h → e → l → l → o
 # st[0] st[1] st[2] ...
@@ -218,13 +218,13 @@ o
 
 
 #   11. WAP to reverse a string using while loop.
-# s = input("enter a string: ")
-# i = 0
-# rev = ""
-# while i < len(s):
-#     rev = s[i] + rev
-#     i += 1
-# print(rev)
+s = input("enter a string: ")
+i = 0
+rev = ""
+while i < len(s):
+    rev = s[i] + rev
+    i += 1
+print(rev)
 
 # h+"" = h
 # e+h = eh
@@ -238,19 +238,19 @@ olleh
 
 
 #   12. WAP to check whether given string is palindrome or not using while loop.
-# s = input("enter a string: ")
-# i = 0
-# rev = ""
-# while i < len(s):
-#     rev = s[i] + rev
-#     i += 1
-# if rev == s:
-#     print(f"{s} is palindrome")
-# else:
-#     print(f"{s} is not palindrome")
+s = input("enter a string: ")
+i = 0
+rev = ""
+while i < len(s):
+    rev = s[i] + rev
+    i += 1
+if rev == s:
+    print(f"{s} is palindrome")
+else:
+    print(f"{s} is not palindrome")
 
-# mom == mom
-# malayalam == malayalam
+mom == mom
+malayalam == malayalam
 
 """
 enter a string: mom
@@ -267,16 +267,16 @@ malayalam is palindrome
 #   13. WAP to convert uppercase letters into lowercase and lowercase letters into uppercase without using string methods using while loop.
 
 # By using string methods
-# n = input("enter a string: ")
-# i = 0
-# res = ""
-# while i < len(n):
-#     if n[i].isupper():
-#         res = res + n[i].lower()
-#     else:
-#         res = res + n[i].upper()
-#     i += 1
-# print(res)
+n = input("enter a string: ")
+i = 0
+res = ""
+while i < len(n):
+    if n[i].isupper():
+        res = res + n[i].lower()
+    else:
+        res = res + n[i].upper()
+    i += 1
+print(res)
 
 # H → h
 # e → E
@@ -289,16 +289,16 @@ hElLO
 
 
 # Without using string methods
-# s = input("enter a string: ")
-# i = 0
-# res = ""
-# while i < len(s):
-#     if ord("A") <= ord(s[i]) <= ord("Z"):
-#         res = res + chr(ord(s[i]) + 32)
-#     else:
-#         res = res + chr(ord(s[i]) - 32)
-#     i += 1
-# print(res)
+s = input("enter a string: ")
+i = 0
+res = ""
+while i < len(s):
+    if ord("A") <= ord(s[i]) <= ord("Z"):
+        res = res + chr(ord(s[i]) + 32)
+    else:
+        res = res + chr(ord(s[i]) - 32)
+    i += 1
+print(res)
 
 # 65-90 → A-Z
 # +32 → a-z
@@ -311,17 +311,17 @@ hElLO
 
 
 #   14. WAP to print fibonacci series using while loop.
-# n = int(input("enter a number: "))
-# a = 0
-# b = 1
-# print(a, b, end=" ")
-# i = 1
-# while i <= n - 2:
-#     c = a + b
-#     print(c, end=" ")
-#     a = b
-#     b = c
-#     i += 1
+n = int(input("enter a number: "))
+a = 0
+b = 1
+print(a, b, end=" ")
+i = 1
+while i <= n - 2:
+    c = a + b
+    print(c, end=" ")
+    a = b
+    b = c
+    i += 1
 
 # 0+1 = 1
 # 1+1 = 2
@@ -333,14 +333,14 @@ hElLO
 """
 
 #   15. WAP to print factorial of a given number using while loop.
-# n = 5
-# fact = 1
+n = 5
+fact = 1
 
-# while n > 0:
-#     fact = fact * n
-#     n -= 1
+while n > 0:
+    fact = fact * n
+    n -= 1
 
-# print(fact)
+print(fact)
 
 # 1*5 = 5
 # 5*4 = 20
@@ -353,13 +353,13 @@ hElLO
 """
 
 #   16. WAP to check whether a given number is perfect square or not.
-# n = int(input("enter a number: "))
-# temp = n ** 0.5
+n = int(input("enter a number: "))
+temp = n ** 0.5
 
-# if temp == temp // 1:
-#     print(f"{n} is a perfect square")
-# else:
-#     print(f"{n} is not a perfect square")
+if temp == temp // 1:
+    print(f"{n} is a perfect square")
+else:
+    print(f"{n} is not a perfect square")
 
 # 25 ** 0.5 = 5.0
 # 5.0 // 1 = 5.0
@@ -374,19 +374,19 @@ enter a number: 20
 
 
 #   17. WAP to check whether a given number is perfect number or not using while loop.
-# n = int(input("enter a number: "))
-# i = 1
-# sum = 0
+n = int(input("enter a number: "))
+i = 1
+sum = 0
 
-# while i <= n // 2:
-#     if n % i == 0:
-#         sum += i
-#     i += 1
+while i <= n // 2:
+    if n % i == 0:
+        sum += i
+    i += 1
 
-# if sum == n:
-#     print(f"{n} is a perfect number")
-# else:
-#     print(f"{n} is not a perfect number")
+if sum == n:
+    print(f"{n} is a perfect number")
+else:
+    print(f"{n} is not a perfect number")
 
 # 6 % 1 = 0  → sum = 0+1 = 1
 # 6 % 2 = 0  → sum = 1+2 = 3
@@ -402,14 +402,14 @@ enter a number: 10
 
 
 #   18. WAP to print sum of digits present in a number using while loop.
-# n = int(input("enter a number: "))
-# sum = 0
+n = int(input("enter a number: "))
+sum = 0
 
-# while n > 0:
-#     sum += n % 10
-#     n //= 10
+while n > 0:
+    sum += n % 10
+    n //= 10
 
-# print(sum)
+print(sum)
 
 # 0+4 = 4
 # 4+3 = 7
@@ -423,18 +423,18 @@ enter a number: 1234
 
 
 #   19. WAP to check whether a given number is harshad number or not using while loop.
-# n = int(input("enter a number: "))
-# num = n
-# sum = 0
+n = int(input("enter a number: "))
+num = n
+sum = 0
 
-# while n > 0:
-#     sum += n % 10
-#     n //= 10
+while n > 0:
+    sum += n % 10
+    n //= 10
 
-# if num % sum == 0:
-#     print(f"{num} is a harshad number")
-# else:
-#     print(f"{num} is not a harshad number")
+if num % sum == 0:
+    print(f"{num} is a harshad number")
+else:
+    print(f"{num} is not a harshad number")
 
 # 18 % 10 = 8   → sum = 8
 # 1 % 10 = 1    → sum = 8+1 = 9
@@ -450,25 +450,25 @@ enter a number: 19
 
 
 #   20. WAP to check whether a given number is strong number or not using while loop.
-# n = int(input("enter a number: "))
-# num = n
-# sum = 0
+n = int(input("enter a number: "))
+num = n
+sum = 0
 
-# while n > 0:
-#     digit = n % 10
-#     fact = 1
+while n > 0:
+    digit = n % 10
+    fact = 1
 
-#     while digit > 0:
-#         fact *= digit
-#         digit -= 1
+    while digit > 0:
+        fact *= digit
+        digit -= 1
 
-#     sum += fact
-#     n //= 10
+    sum += fact
+    n //= 10
 
-# if sum == num:
-#     print(f"{num} is a strong number")
-# else:
-#     print(f"{num} is not a strong number")
+if sum == num:
+    print(f"{num} is a strong number")
+else:
+    print(f"{num} is not a strong number")
 
 # 5! = 5*4*3*2*1 = 120
 # 4! = 4*3*2*1 = 24
@@ -484,19 +484,19 @@ enter a number: 123
 """
 
 #   21. WAP to traverse through a list and check whether the word length is even or odd, if even add as it is else reverse the word and add to a new list using while loop.
-# lst1 = ["apple", "even", "odd", "hi", "spider"]
-# i = 0
-# lst2 = []
-# while i < len(lst1):
+lst1 = ["apple", "even", "odd", "hi", "spider"]
+i = 0
+lst2 = []
+while i < len(lst1):
 # len(word) % 2 == 0 --> even length
 # len(word) % 2 != 0 --> odd length
 
-#     if len(lst1[i]) % 2 == 0:
-#         lst2.append(lst1[i])
-#     else:
-#         lst2.append(lst1[i][::-1])
-#     i += 1
-# print(lst2)
+    if len(lst1[i]) % 2 == 0:
+        lst2.append(lst1[i])
+    else:
+        lst2.append(lst1[i][::-1])
+    i += 1
+print(lst2)
 
 # apple  --> odd  --> elppa
 # even   --> even --> even
@@ -509,18 +509,18 @@ enter a number: 123
 """
 
 #   22. WAP to traverse through a list and check whether the word starts with vowel or consonant, if vowel add as it is else reverse the word and add to a new list using while loop.
-# lst1 = ["apple", "even", "odd", "hi", "spider"]
-# i = 0
-# lst2 = []
-# while i < len(lst1):
+lst1 = ["apple", "even", "odd", "hi", "spider"]
+i = 0
+lst2 = []
+while i < len(lst1):
 # word[0] --> first letter in "aeiouAEIOU" --> vowel checking
 
-#     if lst1[i][0] in "aeiouAEIOU":
-#         lst2.append(lst1[i])
-#     else:
-#         lst2.append(lst1[i][::-1])
-#     i += 1
-# print(lst2)
+    if lst1[i][0] in "aeiouAEIOU":
+        lst2.append(lst1[i])
+    else:
+        lst2.append(lst1[i][::-1])
+    i += 1
+print(lst2)
 
 # apple  --> starts with vowel     --> apple
 # even   --> starts with vowel     --> even
@@ -534,16 +534,16 @@ enter a number: 123
 """
 
 #   23. WAP to traverse through a list and create a new list with tuple of word and index if word length is even else word and length of the word using while loop.
-# lst1 = ["facebook", "insta", "whatsapp", "twitter"]
-# i = 0
-# lst2 = []
-# while i < len(lst1):
-#     if len(lst1[i]) % 2 == 0:
-#         lst2.append((lst1[i], i))
-#     else:
-#         lst2.append((lst1[i], len(lst1[i])))
-#     i += 1
-# print(lst2)
+lst1 = ["facebook", "insta", "whatsapp", "twitter"]
+i = 0
+lst2 = []
+while i < len(lst1):
+    if len(lst1[i]) % 2 == 0:
+        lst2.append((lst1[i], i))
+    else:
+        lst2.append((lst1[i], len(lst1[i])))
+    i += 1
+print(lst2)
 
 # len(word) % 2 == 0 --> even length
 # even  --> (word, index)
@@ -559,13 +559,13 @@ enter a number: 123
 """
 
 #   24. WAP to create a list with word and reverse word pair inside a tuple using while loop.
-# lst1 = ["facebook", "insta", "whatsapp", "twitter"]
-# i = 0
-# lst2 = []
-# while i < len(lst1):
-#     lst2.append((lst1[i], lst1[i][::-1]))
-#     i += 1
-# print(lst2)
+lst1 = ["facebook", "insta", "whatsapp", "twitter"]
+i = 0
+lst2 = []
+while i < len(lst1):
+    lst2.append((lst1[i], lst1[i][::-1]))
+    i += 1
+print(lst2)
 
 """
 [('facebook', 'koobecaf'), ('insta', 'atsni'), ('whatsapp', 'ppastahw'), ('twitter', 'rettiwt')]
@@ -573,21 +573,21 @@ enter a number: 123
 
 #   25. WAP to create a dictionary with key as word and value as index of the word using while loop.
 
-# lst = ["apple", "mango", "grapes", "orange"]
+lst = ["apple", "mango", "grapes", "orange"]
 
-# d = {}
-# i = 0
+d = {}
+i = 0
 
-# while i < len(lst):
+while i < len(lst):
 # dictionary[key] = value
 # key   --> word
 # value --> index
 
-#     d[lst[i]] = i
+    d[lst[i]] = i
 
-#     i += 1
+    i += 1
 
-# print(d)
+print(d)
 
 # apple  --> index 0
 # mango  --> index 1
@@ -599,16 +599,16 @@ enter a number: 123
 """
 
 #   26. WAP to create a dictionary with key as word and value as index if word length is even else length of the word using while loop.
-# lst = ["apple", "mango", "grapes", "orange"]
-# i = 0
-# d = {}
-# while i < len(lst):
-#     if len(lst[i]) % 2 == 0:
-#         d[lst[i]] = i
-#     else:
-#         d[lst[i]] = len(lst[i])
-#     i += 1
-# print(d)
+lst = ["apple", "mango", "grapes", "orange"]
+i = 0
+d = {}
+while i < len(lst):
+    if len(lst[i]) % 2 == 0:
+        d[lst[i]] = i
+    else:
+        d[lst[i]] = len(lst[i])
+    i += 1
+print(d)
 
 # len(word) % 2 == 0 --> even length
 # even --> value = index
@@ -625,26 +625,26 @@ enter a number: 123
 
 
 #   27. WAP to create a dictionary with key as number and value as square of the number if even else cube of the number using while loop.
-# lst = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
-# i = 0
-# d = {}
-# while i < len(lst):
-#     if lst[i] % 2 == 0:
-#         d[lst[i]] = lst[i] ** 2
-#     else:
-#         d[lst[i]] = lst[i] ** 3
-#     i += 1
-# print(d)
+lst = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+i = 0
+d = {}
+while i < len(lst):
+    if lst[i] % 2 == 0:
+        d[lst[i]] = lst[i] ** 2
+    else:
+        d[lst[i]] = lst[i] ** 3
+    i += 1
+print(d)
 
 """
 {1: 1, 2: 4, 3: 27, 4: 16, 5: 125, 6: 36, 7: 343, 8: 64, 9: 729, 0: 0}
 """
 
 #   28. WAP to print numbers from n to 1 using while loop.
-# n = int(input("enter a number: "))
-# while n > 0:
-#     print(n, end=" ")
-#     n -= 1
+n = int(input("enter a number: "))
+while n > 0:
+    print(n, end=" ")
+    n -= 1
 
 """
 enter a number: 25
@@ -653,7 +653,7 @@ enter a number: 25
 
 #   29. WAP to print sum of first n natural numbers using while loop.
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
 # i --> starts from 1
 # sum --> stores total
@@ -666,14 +666,14 @@ enter a number: 25
 # i=4 --> sum=6+4 = 10
 # i=5 --> sum=10+5 = 15
 
-# i = 1
-# sum = 0
+i = 1
+sum = 0
 
-# while i <= n:
-#     sum = sum + i
-#     i += 1
+while i <= n:
+    sum = sum + i
+    i += 1
 
-# print(sum)
+print(sum)
 
 """
 enter a number: 5
@@ -682,7 +682,7 @@ enter a number: 5
 
 #   30. WAP to print multiplication table in reverse order using while loop.
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
 # i --> starts from 10
 # reverse table --> 10 to 1
@@ -691,11 +691,11 @@ enter a number: 5
 # 5 * 9 = 45
 # 5 * 8 = 40
 
-# i = 10
+i = 10
 
-# while i >= 1:
-#     print(f"{n} * {i} = {n*i}")
-#     i -= 1
+while i >= 1:
+    print(f"{n} * {i} = {n*i}")
+    i -= 1
 
 """
 enter a number: 5
@@ -714,7 +714,7 @@ enter a number: 5
 
 #   31. WAP to count vowels and consonants in a string using while loop.
 
-# s = input("enter a string: ")
+s = input("enter a string: ")
 
 # vowel --> aeiou
 # consonant --> remaining alphabets
@@ -727,22 +727,22 @@ enter a number: 5
 # v --> vowel count
 # c --> consonant count
 
-# i = 0
-# v = 0
-# c = 0
+i = 0
+v = 0
+c = 0
 
-# while i < len(s):
+while i < len(s):
 
-#     if s[i] in "aeiouAEIOU":
-#         v += 1
+    if s[i] in "aeiouAEIOU":
+        v += 1
 
-#     else:
-#         c += 1
+    else:
+        c += 1
 
-#     i += 1
+    i += 1
 
-# print(f"vowels = {v}")
-# print(f"consonants = {c}")
+print(f"vowels = {v}")
+print(f"consonants = {c}")
 
 """
 enter a string: hello
@@ -751,32 +751,32 @@ consonants = 3
 """
 
 #   32. WAP to print numbers from 1 to 50 divisible by 5 using while loop.
-# n = 50
-# i = 1
-# while i <= n:
-#     if i % 5 == 0:
-#         print(i, end=" ")
-#     i += 1
+n = 50
+i = 1
+while i <= n:
+    if i % 5 == 0:
+        print(i, end=" ")
+    i += 1
 
 """
 5 10 15 20 25 30 35 40 45 50
 """
 
 #   33. WAP to print numbers from 50 to 1 using while loop.
-# n = 50
-# while n > 0:
-#     print(n, end=" ")
-#     n -= 1
+n = 50
+while n > 0:
+    print(n, end=" ")
+    n -= 1
 
 """
 50 49 48 47 46 45 44 43 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
 """
 #   34. WAP to print square of numbers from 1 to n using while loop.
-# n = int(input("enter a number: "))
-# i = 1
-# while i < n + 1:
-#     print(f"square of {i} is {i**2}")
-#     i += 1
+n = int(input("enter a number: "))
+i = 1
+while i < n + 1:
+    print(f"square of {i} is {i**2}")
+    i += 1
 
 """
 enter a number: 15
@@ -797,11 +797,11 @@ square of 14 is 196
 square of 15 is 225
 """
 #   35. WAP to print cube of numbers from 1 to n using while loop.
-# n = int(input("enter a number: "))
-# i = 1
-# while i < n + 1:
-#     print(f"cube of {i} is {i**3}")
-#     i += 1
+n = int(input("enter a number: "))
+i = 1
+while i < n + 1:
+    print(f"cube of {i} is {i**3}")
+    i += 1
 
 """
 enter a number: 9
@@ -818,24 +818,24 @@ cube of 9 is 729
 
 #   36. WAP to count number of digits in a given number using while loop.
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
 # 12345
 # 1234 --> 123 --> 12 --> 1 --> 0
 
 # count --> stores digit count
 
-# count=0+1=1
-# count=1+1=2
-# count=2+1=3
+count=0+1=1
+count=1+1=2
+count=2+1=3
 
-# count = 0
+count = 0
 
-# while n > 0:
-#     count += 1
-#     n = n // 10
+while n > 0:
+    count += 1
+    n = n // 10
 
-# print(count)
+print(count)
 
 """
 enter a number: 12345
@@ -844,7 +844,7 @@ enter a number: 12345
 
 #   37. WAP to print sum of even digits in a given number using while loop.
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
 # 123456
 # even digits --> 2 4 6
@@ -853,18 +853,18 @@ enter a number: 12345
 # n%10 --> last digit
 # n//10 --> removes last digit
 
-# sum = 0
+sum = 0
 
-# while n > 0:
+while n > 0:
 
-#     digit = n % 10
+    digit = n % 10
 
-#     if digit % 2 == 0:
-#         sum += digit
+    if digit % 2 == 0:
+        sum += digit
 
-#     n = n // 10
+    n = n // 10
 
-# print(sum)
+print(sum)
 
 """
 enter a number: 123456
@@ -873,22 +873,22 @@ enter a number: 123456
 
 #   38. WAP to print product of digits in a given number using while loop.
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
 # 1234
 # 1*2*3*4 = 24
 
-# product=1*4=4
-# product=4*3=12
-# product=12*2=24
+product=1*4=4
+product=4*3=12
+product=12*2=24
 
-# product = 1
+product = 1
 
-# while n > 0:
-#     product *= n % 10
-#     n = n // 10
+while n > 0:
+    product *= n % 10
+    n = n // 10
 
-# print(product)
+print(product)
 
 """
 enter a number: 1234
@@ -898,32 +898,32 @@ enter a number: 1234
 #   39. WAP to check whether a given number is spy number or not using while loop.
 
 # Spy Number
-# sum of digits == product of digits
+sum of digits == product of digits
 
 # 123
-# sum = 1+2+3 = 6
-# product = 1*2*3 = 6
+sum = 1+2+3 = 6
+product = 1*2*3 = 6
 
-# n = int(input("enter a number: "))
-# temp = n
+n = int(input("enter a number: "))
+temp = n
 
-# sum = 0
-# product = 1
+sum = 0
+product = 1
 
-# while n > 0:
+while n > 0:
 
-#     digit = n % 10
+    digit = n % 10
 
-#     sum += digit
-#     product *= digit
+    sum += digit
+    product *= digit
 
-#     n = n // 10
+    n = n // 10
 
-# if sum == product:
-#     print("spy number")
+if sum == product:
+    print("spy number")
 
-# else:
-#     print("not a spy number")
+else:
+    print("not a spy number")
 
 """
 enter a number: 123
@@ -936,27 +936,27 @@ not a spy number
 #   40. WAP to check whether a given number is neon number or not using while loop.
 
 # Neon Number
-# sum of digits of square == original number
+sum of digits of square == original number
 
 # 9
 # 9*9 = 81
 # 8+1 = 9
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
-# square = n * n
-# sum = 0
+square = n * n
+sum = 0
 
-# while square > 0:
+while square > 0:
 
-#     sum += square % 10
-#     square = square // 10
+    sum += square % 10
+    square = square // 10
 
-# if sum == n:
-#     print("neon number")
+if sum == n:
+    print("neon number")
 
-# else:
-#     print("not a neon number")
+else:
+    print("not a neon number")
 
 """
 enter a number: 9
@@ -977,16 +977,16 @@ not a neon number
 # 12%2==0
 # 12%3==0
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
-# i = 1
+i = 1
 
-# while i <= n:
+while i <= n:
 
-#     if n % i == 0:
-#         print(i, end=" ")
+    if n % i == 0:
+        print(i, end=" ")
 
-#     i += 1
+    i += 1
 
 """
 enter a number: 12
@@ -1001,23 +1001,23 @@ enter a number: 12
 # 7 --> 1,7
 # 5 --> 1,5
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
-# i = 1
-# count = 0
+i = 1
+count = 0
 
-# while i <= n:
+while i <= n:
 
-#     if n % i == 0:
-#         count += 1
+    if n % i == 0:
+        count += 1
 
-#     i += 1
+    i += 1
 
-# if count == 2:
-#     print("prime number")
+if count == 2:
+    print("prime number")
 
-# else:
-#     print("not a prime number")
+else:
+    print("not a prime number")
 
 """
 enter a number: 7
@@ -1029,26 +1029,26 @@ not a prime number
 
 #   43. WAP to print prime numbers from 1 to n using while loop.
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
-# num = 1
+num = 1
 
-# while num <= n:
+while num <= n:
 
-#     i = 1
-#     count = 0
+    i = 1
+    count = 0
 
-#     while i <= num:
+    while i <= num:
 
-#         if num % i == 0:
-#             count += 1
+        if num % i == 0:
+            count += 1
 
-#         i += 1
+        i += 1
 
-#     if count == 2:
-#         print(num, end=" ")
+    if count == 2:
+        print(num, end=" ")
 
-#     num += 1
+    num += 1
 
 """
 enter a number: 20
@@ -1066,19 +1066,19 @@ enter a number: 20
 # 2*1=2
 # 2*2=4
 
-# table = 1
+table = 1
 
-# while table <= 5:
+while table <= 5:
 
-#     i = 1
+    i = 1
 
-#     while i <= 10:
-#         print(f"{table} * {i} = {table*i}")
-#         i += 1
+    while i <= 10:
+        print(f"{table} * {i} = {table*i}")
+        i += 1
 
-#     print()
+    print()
 
-#     table += 1
+    table += 1
 
 """
 1 * 1 = 1
@@ -1094,27 +1094,27 @@ enter a number: 20
 # uppercase --> H L L
 # lowercase --> e o
 
-# upper = 3
-# lower = 2
+upper = 3
+lower = 2
 
-# s = input("enter a string: ")
+s = input("enter a string: ")
 
-# i = 0
-# upper = 0
-# lower = 0
+i = 0
+upper = 0
+lower = 0
 
-# while i < len(s):
+while i < len(s):
 
-#     if "A" <= s[i] <= "Z":
-#         upper += 1
+    if "A" <= s[i] <= "Z":
+        upper += 1
 
-#     elif "a" <= s[i] <= "z":
-#         lower += 1
+    elif "a" <= s[i] <= "z":
+        lower += 1
 
-#     i += 1
+    i += 1
 
-# print(f"uppercase = {upper}")
-# print(f"lowercase = {lower}")
+print(f"uppercase = {upper}")
+print(f"lowercase = {lower}")
 
 """
 enter a string: HeLLo
@@ -1124,22 +1124,22 @@ lowercase = 2
 
 #   46. WAP to remove spaces from a string using while loop.
 
-# s = input("enter a string: ")
+s = input("enter a string: ")
 
 # hello world
 # helloworld
 
-# i = 0
-# res = ""
+i = 0
+res = ""
 
-# while i < len(s):
+while i < len(s):
 
-#     if s[i] != " ":
-#         res += s[i]
+    if s[i] != " ":
+        res += s[i]
 
-#     i += 1
+    i += 1
 
-# print(res)
+print(res)
 
 """
 enter a string: hello world
@@ -1155,16 +1155,16 @@ helloworld
 # even index --> 0 2 4
 # output --> p t o
 
-# s = input("enter a string: ")
+s = input("enter a string: ")
 
-# i = 0
+i = 0
 
-# while i < len(s):
+while i < len(s):
 
-#     if i % 2 == 0:
-#         print(s[i], end=" ")
+    if i % 2 == 0:
+        print(s[i], end=" ")
 
-#     i += 1
+    i += 1
 
 """
 enter a string: python
@@ -1173,7 +1173,7 @@ p t o
 
 #   48. WAP to create a list with length of each word using while loop.
 
-# lst = ["apple", "hi", "python"]
+lst = ["apple", "hi", "python"]
 
 # apple --> 5
 # hi --> 2
@@ -1181,18 +1181,18 @@ p t o
 
 # output --> [5,2,6]
 
-# lst = ["apple", "hi", "python"]
+lst = ["apple", "hi", "python"]
 
-# i = 0
-# res = []
+i = 0
+res = []
 
-# while i < len(lst):
+while i < len(lst):
 
-#     res.append(len(lst[i]))
+    res.append(len(lst[i]))
 
-#     i += 1
+    i += 1
 
-# print(res)
+print(res)
 
 """
 [5, 2, 6]
@@ -1203,20 +1203,20 @@ p t o
 # apple --> elppa
 # hi --> ih
 
-# {'apple':'elppa'}
+{'apple':'elppa'}
 
-# lst = ["apple", "hi", "python"]
+lst = ["apple", "hi", "python"]
 
-# i = 0
-# d = {}
+i = 0
+d = {}
 
-# while i < len(lst):
+while i < len(lst):
 
-#     d[lst[i]] = lst[i][::-1]
+    d[lst[i]] = lst[i][::-1]
 
-#     i += 1
+    i += 1
 
-# print(d)
+print(d)
 
 """
 {'apple': 'elppa', 'hi': 'ih', 'python': 'nohtyp'}
@@ -1225,21 +1225,21 @@ p t o
 #   50. WAP to check whether a given number is automorphic number or not using while loop.
 
 # Automorphic Number
-# number ending digits == square ending digits
+number ending digits == square ending digits
 
 # 5 --> 25
 # 6 --> 36
 # 25 --> 625
 
-# n = int(input("enter a number: "))
+n = int(input("enter a number: "))
 
-# square = n * n
+square = n * n
 
-# if str(square).endswith(str(n)):
-#     print("automorphic number")
+if str(square).endswith(str(n)):
+    print("automorphic number")
 
-# else:
-#     print("not automorphic number")
+else:
+    print("not automorphic number")
 
 """
 enter a number: 25

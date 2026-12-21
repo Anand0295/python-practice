@@ -5,15 +5,15 @@
 # 1. WAP to convert string into uppercase using upper()
 
 # SYNTAX:
-# string.upper()
+string.upper()
 
 # s --> original string
 # upper() --> converts lowercase into uppercase
 
 # hello --> HELLO
 
-# s = "hello"
-# print(s.upper())
+s = "hello"
+print(s.upper())
 
 """
 HELLO
@@ -23,12 +23,12 @@ HELLO
 # 2. WAP to convert string into lowercase using lower()
 
 # SYNTAX:
-# string.lower()
+string.lower()
 
 # HELLO --> hello
 
-# s = "HELLO"
-# print(s.lower())
+s = "HELLO"
+print(s.lower())
 
 """
 hello
@@ -38,13 +38,13 @@ hello
 # 3. WAP to swap uppercase into lowercase and vice versa using swapcase()
 
 # SYNTAX:
-# string.swapcase()
+string.swapcase()
 
 # H --> h
 # e --> E
 
-# s = "HeLLo"
-# print(s.swapcase())
+s = "HeLLo"
+print(s.swapcase())
 
 """
 hEllO
@@ -54,15 +54,15 @@ hEllO
 # 4. WAP to capitalize first letter using capitalize()
 
 # SYNTAX:
-# string.capitalize()
+string.capitalize()
 
 # first letter --> uppercase
 # remaining --> lowercase
 
 # python programming --> Python programming
 
-# s = "python programming"
-# print(s.capitalize())
+s = "python programming"
+print(s.capitalize())
 
 """
 Python programming
@@ -72,14 +72,14 @@ Python programming
 # 5. WAP to convert every word first letter into uppercase using title()
 
 # SYNTAX:
-# string.title()
+string.title()
 
 # every word first letter --> uppercase
 
 # python programming --> Python Programming
 
-# s = "python programming language"
-# print(s.title())
+s = "python programming language"
+print(s.title())
 
 """
 Python Programming Language
@@ -89,15 +89,15 @@ Python Programming Language
 # 6. WAP to remove spaces from both sides using strip()
 
 # SYNTAX:
-# string.strip()
+string.strip()
 
 # left spaces removed
 # right spaces removed
 
 # "   hello   " --> "hello"
 
-# s = "   hello   "
-# print(s.strip())
+s = "   hello   "
+print(s.strip())
 
 """
 hello
@@ -107,14 +107,14 @@ hello
 # 7. WAP to remove left side spaces using lstrip()
 
 # SYNTAX:
-# string.lstrip()
+string.lstrip()
 
 # left spaces removed only
 
 # "   hello" --> "hello"
 
-# s = "   hello"
-# print(s.lstrip())
+s = "   hello"
+print(s.lstrip())
 
 """
 hello
@@ -124,14 +124,14 @@ hello
 # 8. WAP to remove right side spaces using rstrip()
 
 # SYNTAX:
-# string.rstrip()
+string.rstrip()
 
 # right spaces removed only
 
 # "hello   " --> "hello"
 
-# s = "hello   "
-# print(s.rstrip())
+s = "hello   "
+print(s.rstrip())
 
 """
 hello
@@ -141,14 +141,14 @@ hello
 # 9. WAP to replace one character with another using replace()
 
 # SYNTAX:
-# string.replace(old,new)
+string.replace(old,new)
 
 # a --> @
 
 # banana --> b@n@n@
 
-# s = "banana"
-# print(s.replace("a", "@"))
+s = "banana"
+print(s.replace("a", "@"))
 
 """
 b@n@n@
@@ -158,13 +158,13 @@ b@n@n@
 # 10. WAP to replace all spaces with hyphen using replace()
 
 # SYNTAX:
-# string.replace(" ","-")
+string.replace(" ","-")
 
 # hello python world
 # hello-python-world
 
-# s = "hello python world"
-# print(s.replace(" ", "-"))
+s = "hello python world"
+print(s.replace(" ", "-"))
 
 """
 hello-python-world
@@ -174,15 +174,15 @@ hello-python-world
 # 11. WAP to split string into list using split()
 
 # SYNTAX:
-# string.split()
+string.split()
 
 # words separated into list
 
 # python java c
-# ['python','java','c']
+['python','java','c']
 
-# s = "python java c"
-# print(s.split())
+s = "python java c"
+print(s.split())
 
 """
 ['python', 'java', 'c']
@@ -192,14 +192,14 @@ hello-python-world
 # 12. WAP to split string from right side using rsplit()
 
 # SYNTAX:
-# string.rsplit(separator,maxsplit)
+string.rsplit(separator,maxsplit)
 
 # right side splitting
 
 # one two three four
 
-# s = "one two three four"
-# print(s.rsplit(" ", 2))
+s = "one two three four"
+print(s.rsplit(" ", 2))
 
 """
 ['one two', 'three', 'four']
@@ -209,13 +209,13 @@ hello-python-world
 # 13. WAP to count occurrences of a character using count()
 
 # SYNTAX:
-# string.count(value)
+string.count(value)
 
 # banana
 # a --> 3 times
 
-# s = "banana"
-# print(s.count("a"))
+s = "banana"
+print(s.count("a"))
 
 """
 3
@@ -225,13 +225,13 @@ hello-python-world
 # 14. WAP to count occurrences of a word in sentence
 
 # SYNTAX:
-# string.count(word)
+string.count(word)
 
 # hi hello hi python hi
 # hi --> 3
 
-# s = "hi hello hi python hi"
-# print(s.count("hi"))
+s = "hi hello hi python hi"
+print(s.count("hi"))
 
 """
 3
@@ -245,11 +245,11 @@ hello-python-world
 
 # list --> string
 
-# ['python','java','c']
+['python','java','c']
 # python java c
 
-# lst = ["python", "java", "c"]
-# print(" ".join(lst))
+lst = ["python", "java", "c"]
+print(" ".join(lst))
 
 """
 python java c
@@ -259,13 +259,13 @@ python java c
 # 16. WAP to check whether string starts with given word using startswith()
 
 # SYNTAX:
-# string.startswith(value)
+string.startswith(value)
 
 # python programming
 # starts with python --> True
 
-# s = "python programming"
-# print(s.startswith("python"))
+s = "python programming"
+print(s.startswith("python"))
 
 """
 True
@@ -275,13 +275,13 @@ True
 # 17. WAP to check whether string ends with given word using endswith()
 
 # SYNTAX:
-# string.endswith(value)
+string.endswith(value)
 
 # hello.py
 # ends with .py --> True
 
-# s = "hello.py"
-# print(s.endswith(".py"))
+s = "hello.py"
+print(s.endswith(".py"))
 
 """
 True
@@ -291,13 +291,13 @@ True
 # 18. WAP to find first index position using index()
 
 # SYNTAX:
-# string.index(value)
+string.index(value)
 
 # banana
 # first a --> index 1
 
-# s = "banana"
-# print(s.index("a"))
+s = "banana"
+print(s.index("a"))
 
 """
 1
@@ -307,13 +307,13 @@ True
 # 19. WAP to find last index position using rindex()
 
 # SYNTAX:
-# string.rindex(value)
+string.rindex(value)
 
 # banana
 # last a --> index 5
 
-# s = "banana"
-# print(s.rindex("a"))
+s = "banana"
+print(s.rindex("a"))
 
 """
 5
@@ -323,13 +323,13 @@ True
 # 20. WAP to find first occurrence using find()
 
 # SYNTAX:
-# string.find(value)
+string.find(value)
 
 # banana
 # first n --> index 2
 
-# s = "banana"
-# print(s.find("n"))
+s = "banana"
+print(s.find("n"))
 
 """
 2
@@ -339,13 +339,13 @@ True
 # 21. WAP to find last occurrence using rfind()
 
 # SYNTAX:
-# string.rfind(value)
+string.rfind(value)
 
 # banana
 # last n --> index 4
 
-# s = "banana"
-# print(s.rfind("n"))
+s = "banana"
+print(s.rfind("n"))
 
 """
 4
@@ -355,12 +355,12 @@ True
 # 22. WAP to check whether string is uppercase using isupper()
 
 # SYNTAX:
-# string.isupper()
+string.isupper()
 
 # HELLO --> uppercase
 
-# s = "HELLO"
-# print(s.isupper())
+s = "HELLO"
+print(s.isupper())
 
 """
 True
@@ -370,12 +370,12 @@ True
 # 23. WAP to check whether string is lowercase using islower()
 
 # SYNTAX:
-# string.islower()
+string.islower()
 
 # hello --> lowercase
 
-# s = "hello"
-# print(s.islower())
+s = "hello"
+print(s.islower())
 
 """
 True
@@ -385,12 +385,12 @@ True
 # 24. WAP to check whether string contains only digits using isdigit()
 
 # SYNTAX:
-# string.isdigit()
+string.isdigit()
 
 # 12345 --> digits only
 
-# s = "12345"
-# print(s.isdigit())
+s = "12345"
+print(s.isdigit())
 
 """
 True
@@ -400,12 +400,12 @@ True
 # 25. WAP to check whether string contains only alphabets using isalpha()
 
 # SYNTAX:
-# string.isalpha()
+string.isalpha()
 
 # python --> alphabets only
 
-# s = "python"
-# print(s.isalpha())
+s = "python"
+print(s.isalpha())
 
 """
 True
@@ -415,12 +415,12 @@ True
 # 26. WAP to check whether string contains alphabets and numbers using isalnum()
 
 # SYNTAX:
-# string.isalnum()
+string.isalnum()
 
 # python123 --> alphabets + numbers
 
-# s = "python123"
-# print(s.isalnum())
+s = "python123"
+print(s.isalnum())
 
 """
 True
@@ -430,12 +430,12 @@ True
 # 27. WAP to check whether string contains only spaces using isspace()
 
 # SYNTAX:
-# string.isspace()
+string.isspace()
 
 # "   " --> spaces only
 
-# s = "   "
-# print(s.isspace())
+s = "   "
+print(s.isspace())
 
 """
 True
@@ -445,12 +445,12 @@ True
 # 28. WAP to check whether string is title case using istitle()
 
 # SYNTAX:
-# string.istitle()
+string.istitle()
 
 # Hello Python --> title case
 
-# s = "Hello Python"
-# print(s.istitle())
+s = "Hello Python"
+print(s.istitle())
 
 """
 True
@@ -460,18 +460,18 @@ True
 # 29. WAP to replace vowels with * using replace()
 
 # SYNTAX:
-# string.replace(old,new)
+string.replace(old,new)
 
 # education
 # *d*c*t**n
 
-# s = "education"
-# s = s.replace("a", "*")
-# s = s.replace("e", "*")
-# s = s.replace("i", "*")
-# s = s.replace("o", "*")
-# s = s.replace("u", "*")
-# print(s)
+s = "education"
+s = s.replace("a", "*")
+s = s.replace("e", "*")
+s = s.replace("i", "*")
+s = s.replace("o", "*")
+s = s.replace("u", "*")
+print(s)
 
 """
 *d*c*t**n
@@ -481,13 +481,13 @@ True
 # 30. WAP to split email using @ symbol
 
 # SYNTAX:
-# string.split("@")
+string.split("@")
 
 # abc@gmail.com
-# ['abc','gmail.com']
+['abc','gmail.com']
 
-# email = "abc@gmail.com"
-# print(email.split("@"))
+email = "abc@gmail.com"
+print(email.split("@"))
 
 """
 ['abc', 'gmail.com']
@@ -497,13 +497,13 @@ True
 # 31. WAP to count number of spaces in string
 
 # SYNTAX:
-# string.count(" ")
+string.count(" ")
 
 # hello python world
 # spaces --> 2
 
-# s = "hello python world"
-# print(s.count(" "))
+s = "hello python world"
+print(s.count(" "))
 
 """
 2
@@ -517,8 +517,8 @@ True
 
 # tuple --> string
 
-# t = ("python", "java", "c")
-# print("-".join(t))
+t = ("python", "java", "c")
+print("-".join(t))
 
 """
 python-java-c
@@ -528,18 +528,18 @@ python-java-c
 # 33. WAP to remove special characters using replace()
 
 # SYNTAX:
-# string.replace(old,"")
+string.replace(old,"")
 
 # @ # ! removed
 
 # hello@123#python!
 # hello123python
 
-# s = "hello@123#python!"
-# s = s.replace("@", "")
-# s = s.replace("#", "")
-# s = s.replace("!", "")
-# print(s)
+s = "hello@123#python!"
+s = s.replace("@", "")
+s = s.replace("#", "")
+s = s.replace("!", "")
+print(s)
 
 """
 hello123python
@@ -549,12 +549,12 @@ hello123python
 # 34. WAP to check whether filename ends with .py
 
 # SYNTAX:
-# string.endswith(".py")
+string.endswith(".py")
 
 # program.py --> True
 
-# file = "program.py"
-# print(file.endswith(".py"))
+file = "program.py"
+print(file.endswith(".py"))
 
 """
 True
@@ -564,13 +564,13 @@ True
 # 35. WAP to extract domain name from email
 
 # SYNTAX:
-# string.split("@")[1]
+string.split("@")[1]
 
 # abc@gmail.com
 # gmail.com
 
-# email = "abc@gmail.com"
-# print(email.split("@")[1])
+email = "abc@gmail.com"
+print(email.split("@")[1])
 
 """
 gmail.com
@@ -580,13 +580,13 @@ gmail.com
 # 36. WAP to convert snake_case into title case
 
 # SYNTAX:
-# string.replace("_"," ").title()
+string.replace("_"," ").title()
 
 # python_programming_language
 # Python Programming Language
 
-# s = "python_programming_language"
-# print(s.replace("_", " ").title())
+s = "python_programming_language"
+print(s.replace("_", " ").title())
 
 """
 Python Programming Language
@@ -596,22 +596,22 @@ Python Programming Language
 # 37. WAP to count vowels using count()
 
 # SYNTAX:
-# string.count(vowel)
+string.count(vowel)
 
 # education
 # vowels --> 5
 
-# s = "education"
+s = "education"
 
-# count = 0
+count = 0
 
-# count += s.count("a")
-# count += s.count("e")
-# count += s.count("i")
-# count += s.count("o")
-# count += s.count("u")
+count += s.count("a")
+count += s.count("e")
+count += s.count("i")
+count += s.count("o")
+count += s.count("u")
 
-# print(count)
+print(count)
 
 """
 5
@@ -621,13 +621,13 @@ Python Programming Language
 # 38. WAP to remove commas from number string
 
 # SYNTAX:
-# string.replace(",","")
+string.replace(",","")
 
 # 1,00,000
 # 100000
 
-# s = "1,00,000"
-# print(s.replace(",", ""))
+s = "1,00,000"
+print(s.replace(",", ""))
 
 """
 100000
@@ -637,12 +637,12 @@ Python Programming Language
 # 39. WAP to check whether mobile number contains only digits
 
 # SYNTAX:
-# string.isdigit()
+string.isdigit()
 
 # 9876543210 --> digits only
 
-# mobile = "9876543210"
-# print(mobile.isdigit())
+mobile = "9876543210"
+print(mobile.isdigit())
 
 """
 True
@@ -657,13 +657,13 @@ True
 # hello python world
 # world python hello
 
-# s = "hello python world"
+s = "hello python world"
 
-# words = s.split()
+words = s.split()
 
-# words.reverse()
+words.reverse()
 
-# print(" ".join(words))
+print(" ".join(words))
 
 """
 world python hello
@@ -676,16 +676,16 @@ world python hello
 # 41. WAP to add element into list using append()
 
 # SYNTAX:
-# list.append(value)
+list.append(value)
 
 # append() --> adds single element at end
 
-# [1,2,3] + 4
+[1,2,3] + 4
 
-# lst = [1, 2, 3]
-# lst.append(4)
+lst = [1, 2, 3]
+lst.append(4)
 
-# print(lst)
+print(lst)
 
 """
 [1, 2, 3, 4]
@@ -695,16 +695,16 @@ world python hello
 # 42. WAP to add multiple elements using extend()
 
 # SYNTAX:
-# list.extend(iterable)
+list.extend(iterable)
 
 # extend() --> adds multiple values
 
-# [1,2] + [3,4]
+[1,2] + [3,4]
 
-# lst = [1, 2]
-# lst.extend([3, 4])
+lst = [1, 2]
+lst.extend([3, 4])
 
-# print(lst)
+print(lst)
 
 """
 [1, 2, 3, 4]
@@ -714,17 +714,17 @@ world python hello
 # 43. WAP to insert element at specific position using insert()
 
 # SYNTAX:
-# list.insert(index,value)
+list.insert(index,value)
 
 # insert at index 1
 
-# [10,20,30]
+[10,20,30]
 # add 15
 
-# lst = [10, 20, 30]
-# lst.insert(1, 15)
+lst = [10, 20, 30]
+lst.insert(1, 15)
 
-# print(lst)
+print(lst)
 
 """
 [10, 15, 20, 30]
@@ -734,17 +734,17 @@ world python hello
 # 44. WAP to remove element using remove()
 
 # SYNTAX:
-# list.remove(value)
+list.remove(value)
 
 # removes first occurrence
 
-# [1,2,3,2]
+[1,2,3,2]
 # remove 2
 
-# lst = [1, 2, 3, 2]
-# lst.remove(2)
+lst = [1, 2, 3, 2]
+lst.remove(2)
 
-# print(lst)
+print(lst)
 
 """
 [1, 3, 2]
@@ -754,17 +754,17 @@ world python hello
 # 45. WAP to remove last element using pop()
 
 # SYNTAX:
-# list.pop()
+list.pop()
 
 # removes last value
 
-# [10,20,30]
+[10,20,30]
 
-# lst = [10, 20, 30]
+lst = [10, 20, 30]
 
-# lst.pop()
+lst.pop()
 
-# print(lst)
+print(lst)
 
 """
 [10, 20]
@@ -774,17 +774,17 @@ world python hello
 # 46. WAP to remove element at specific index using pop(index)
 
 # SYNTAX:
-# list.pop(index)
+list.pop(index)
 
 # remove index 1
 
-# [10,20,30]
+[10,20,30]
 
-# lst = [10, 20, 30]
+lst = [10, 20, 30]
 
-# lst.pop(1)
+lst.pop(1)
 
-# print(lst)
+print(lst)
 
 """
 [10, 30]
@@ -794,17 +794,17 @@ world python hello
 # 47. WAP to clear complete list using clear()
 
 # SYNTAX:
-# list.clear()
+list.clear()
 
 # removes all elements
 
 # [1,2,3] --> []
 
-# lst = [1, 2, 3]
+lst = [1, 2, 3]
 
-# lst.clear()
+lst.clear()
 
-# print(lst)
+print(lst)
 
 """
 []
@@ -814,15 +814,15 @@ world python hello
 # 48. WAP to delete list using del
 
 # SYNTAX:
-# del variable
+del variable
 
 # deletes complete list
 
-# lst = [1, 2, 3]
+lst = [1, 2, 3]
 
-# del lst
+del lst
 
-# print(lst)
+print(lst)
 
 """
 NameError
@@ -832,16 +832,16 @@ NameError
 # 49. WAP to reverse list using reverse()
 
 # SYNTAX:
-# list.reverse()
+list.reverse()
 
-# [1,2,3]
-# [3,2,1]
+[1,2,3]
+[3,2,1]
 
-# lst = [1, 2, 3]
+lst = [1, 2, 3]
 
-# lst.reverse()
+lst.reverse()
 
-# print(lst)
+print(lst)
 
 """
 [3, 2, 1]
@@ -851,17 +851,17 @@ NameError
 # 50. WAP to sort list in ascending order using sort()
 
 # SYNTAX:
-# list.sort()
+list.sort()
 
 # ascending order
 
-# [4,1,3,2]
+[4,1,3,2]
 
-# lst = [4, 1, 3, 2]
+lst = [4, 1, 3, 2]
 
-# lst.sort()
+lst.sort()
 
-# print(lst)
+print(lst)
 
 """
 [1, 2, 3, 4]
@@ -871,18 +871,18 @@ NameError
 # 51. WAP to sort list in descending order using sort(reverse=True)
 
 # SYNTAX:
-# list.sort(reverse=True)
+list.sort(reverse=True)
 
 # descending order
 
-# [1,2,3,4]
-# [4,3,2,1]
+[1,2,3,4]
+[4,3,2,1]
 
-# lst = [1, 2, 3, 4]
+lst = [1, 2, 3, 4]
 
-# lst.sort(reverse=True)
+lst.sort(reverse=True)
 
-# print(lst)
+print(lst)
 
 """
 [4, 3, 2, 1]
@@ -892,15 +892,15 @@ NameError
 # 52. WAP to count occurrences of element using count()
 
 # SYNTAX:
-# list.count(value)
+list.count(value)
 
 # count of 2
 
-# [1,2,2,3,2]
+[1,2,2,3,2]
 
-# lst = [1, 2, 2, 3, 2]
+lst = [1, 2, 2, 3, 2]
 
-# print(lst.count(2))
+print(lst.count(2))
 
 """
 3
@@ -910,15 +910,15 @@ NameError
 # 53. WAP to find index of element using index()
 
 # SYNTAX:
-# list.index(value)
+list.index(value)
 
 # first index of 20
 
-# [10,20,30]
+[10,20,30]
 
-# lst = [10, 20, 30]
+lst = [10, 20, 30]
 
-# print(lst.index(20))
+print(lst.index(20))
 
 """
 1
@@ -928,18 +928,18 @@ NameError
 # 54. WAP to append list inside another list
 
 # SYNTAX:
-# list.append(list)
+list.append(list)
 
 # nested list created
 
-# [1,2] + [3,4]
+[1,2] + [3,4]
 
-# lst1 = [1, 2]
-# lst2 = [3, 4]
+lst1 = [1, 2]
+lst2 = [3, 4]
 
-# lst1.append(lst2)
+lst1.append(lst2)
 
-# print(lst1)
+print(lst1)
 
 """
 [1, 2, [3, 4]]
@@ -949,17 +949,17 @@ NameError
 # 55. WAP to extend string into list
 
 # SYNTAX:
-# list.extend(string)
+list.extend(string)
 
 # each character added separately
 
 # "python"
 
-# lst = [1, 2]
+lst = [1, 2]
 
-# lst.extend("python")
+lst.extend("python")
 
-# print(lst)
+print(lst)
 
 """
 [1, 2, 'p', 'y', 't', 'h', 'o', 'n']
@@ -969,15 +969,15 @@ NameError
 # 56. WAP to insert list at specific index
 
 # SYNTAX:
-# list.insert(index,list)
+list.insert(index,list)
 
 # list inserted as single element
 
-# lst = [1, 2, 5]
+lst = [1, 2, 5]
 
-# lst.insert(2, [3, 4])
+lst.insert(2, [3, 4])
 
-# print(lst)
+print(lst)
 
 """
 [1, 2, [3, 4], 5]
@@ -987,17 +987,17 @@ NameError
 # 57. WAP to remove duplicate values from list
 
 # SYNTAX:
-# list(set(list))
+list(set(list))
 
 # duplicates removed
 
-# [1,2,2,3]
+[1,2,2,3]
 
-# lst = [1, 2, 2, 3]
+lst = [1, 2, 2, 3]
 
-# lst = list(set(lst))
+lst = list(set(lst))
 
-# print(lst)
+print(lst)
 
 """
 [1, 2, 3]
@@ -1007,17 +1007,17 @@ NameError
 # 58. WAP to pop all elements one by one
 
 # SYNTAX:
-# while len(list)>0:
-#     list.pop()
+while len(list)>0:
+    list.pop()
 
 # removes elements one by one
 
-# [1,2,3]
+[1,2,3]
 
-# lst = [1, 2, 3]
+lst = [1, 2, 3]
 
-# while len(lst) > 0:
-#     print(lst.pop())
+while len(lst) > 0:
+    print(lst.pop())
 
 """
 3
@@ -1029,17 +1029,17 @@ NameError
 # 59. WAP to sort string list alphabetically
 
 # SYNTAX:
-# list.sort()
+list.sort()
 
 # alphabetical sorting
 
-# ["banana","apple","cat"]
+["banana","apple","cat"]
 
-# lst = ["banana", "apple", "cat"]
+lst = ["banana", "apple", "cat"]
 
-# lst.sort()
+lst.sort()
 
-# print(lst)
+print(lst)
 
 """
 ['apple', 'banana', 'cat']
@@ -1049,16 +1049,16 @@ NameError
 # 60. WAP to reverse numeric list
 
 # SYNTAX:
-# list.reverse()
+list.reverse()
 
-# [10,20,30]
-# [30,20,10]
+[10,20,30]
+[30,20,10]
 
-# lst = [10, 20, 30]
+lst = [10, 20, 30]
 
-# lst.reverse()
+lst.reverse()
 
-# print(lst)
+print(lst)
 
 """
 [30, 20, 10]
@@ -1072,18 +1072,18 @@ NameError
 
 # even --> divisible by 2
 
-# [1,2,3,4,6]
+[1,2,3,4,6]
 
-# lst = [1, 2, 3, 4, 6]
+lst = [1, 2, 3, 4, 6]
 
-# count = 0
+count = 0
 
-# for i in lst:
+for i in lst:
 
-#     if i % 2 == 0:
-#         count += 1
+    if i % 2 == 0:
+        count += 1
 
-# print(count)
+print(count)
 
 """
 3
@@ -1097,18 +1097,18 @@ NameError
 
 # odd numbers
 
-# [1,2,3,5]
+[1,2,3,5]
 
-# lst = [1, 2, 3, 5]
+lst = [1, 2, 3, 5]
 
-# count = 0
+count = 0
 
-# for i in lst:
+for i in lst:
 
-#     if i % 2 != 0:
-#         count += 1
+    if i % 2 != 0:
+        count += 1
 
-# print(count)
+print(count)
 
 """
 3
@@ -1122,14 +1122,14 @@ NameError
 
 # 1² 2² 3²
 
-# lst = [1, 2, 3, 4]
+lst = [1, 2, 3, 4]
 
-# res = []
+res = []
 
-# for i in lst:
-#     res.append(i**2)
+for i in lst:
+    res.append(i**2)
 
-# print(res)
+print(res)
 
 """
 [1, 4, 9, 16]
@@ -1143,14 +1143,14 @@ NameError
 
 # 1³ 2³ 3³
 
-# lst = [1, 2, 3]
+lst = [1, 2, 3]
 
-# res = []
+res = []
 
-# for i in lst:
-#     res.append(i**3)
+for i in lst:
+    res.append(i**3)
 
-# print(res)
+print(res)
 
 """
 [1, 8, 27]
@@ -1160,16 +1160,16 @@ NameError
 # 65. WAP to merge two lists using extend()
 
 # SYNTAX:
-# list.extend(list)
+list.extend(list)
 
-# [1,2] + [3,4]
+[1,2] + [3,4]
 
-# lst1 = [1, 2]
-# lst2 = [3, 4]
+lst1 = [1, 2]
+lst2 = [3, 4]
 
-# lst1.extend(lst2)
+lst1.extend(lst2)
 
-# print(lst1)
+print(lst1)
 
 """
 [1, 2, 3, 4]
@@ -1183,18 +1183,18 @@ NameError
 
 # negatives removed
 
-# [-1,2,-3,4]
+[-1,2,-3,4]
 
-# lst = [-1, 2, -3, 4]
+lst = [-1, 2, -3, 4]
 
-# res = []
+res = []
 
-# for i in lst:
+for i in lst:
 
-#     if i >= 0:
-#         res.append(i)
+    if i >= 0:
+        res.append(i)
 
-# print(res)
+print(res)
 
 """
 [2, 4]
@@ -1204,15 +1204,15 @@ NameError
 # 67. WAP to find largest element in list
 
 # SYNTAX:
-# max(list)
+max(list)
 
 # largest value
 
-# [10,50,20]
+[10,50,20]
 
-# lst = [10, 50, 20]
+lst = [10, 50, 20]
 
-# print(max(lst))
+print(max(lst))
 
 """
 50
@@ -1222,15 +1222,15 @@ NameError
 # 68. WAP to find smallest element in list
 
 # SYNTAX:
-# min(list)
+min(list)
 
 # smallest value
 
-# [10,50,20]
+[10,50,20]
 
-# lst = [10, 50, 20]
+lst = [10, 50, 20]
 
-# print(min(lst))
+print(min(lst))
 
 """
 10
@@ -1240,17 +1240,17 @@ NameError
 # 69. WAP to insert element before last position
 
 # SYNTAX:
-# list.insert(-1,value)
+list.insert(-1,value)
 
 # insert before last
 
-# [1,2,4]
+[1,2,4]
 
-# lst = [1, 2, 4]
+lst = [1, 2, 4]
 
-# lst.insert(-1, 3)
+lst.insert(-1, 3)
 
-# print(lst)
+print(lst)
 
 """
 [1, 2, 3, 4]
@@ -1260,19 +1260,19 @@ NameError
 # 70. WAP to remove all occurrences of given element
 
 # SYNTAX:
-# while value in list:
-#     list.remove(value)
+while value in list:
+    list.remove(value)
 
 # remove all 2
 
-# [1,2,2,3,2]
+[1,2,2,3,2]
 
-# lst = [1, 2, 2, 3, 2]
+lst = [1, 2, 2, 3, 2]
 
-# while 2 in lst:
-#     lst.remove(2)
+while 2 in lst:
+    lst.remove(2)
 
-# print(lst)
+print(lst)
 
 """
 [1, 3]
@@ -1285,15 +1285,15 @@ NameError
 # 71. WAP to create tuple using packing
 
 # SYNTAX:
-# t = value1,value2,value3
+t = value1,value2,value3
 
 # packing --> multiple values into tuple
 
 # 10 20 30 --> tuple
 
-# t = 10, 20, 30
+t = 10, 20, 30
 
-# print(t)
+print(t)
 
 """
 (10, 20, 30)
@@ -1303,19 +1303,19 @@ NameError
 # 72. WAP to unpack tuple values into variables
 
 # SYNTAX:
-# a,b,c = tuple
+a,b,c = tuple
 
 # unpacking --> tuple values into variables
 
 # (1,2,3)
 
-# t = (1, 2, 3)
+t = (1, 2, 3)
 
-# a, b, c = t
+a, b, c = t
 
-# print(a)
-# print(b)
-# print(c)
+print(a)
+print(b)
+print(c)
 
 """
 1
@@ -1327,15 +1327,15 @@ NameError
 # 73. WAP to count occurrences using tuple count()
 
 # SYNTAX:
-# tuple.count(value)
+tuple.count(value)
 
 # count of 2
 
 # (1,2,2,3)
 
-# t = (1, 2, 2, 3)
+t = (1, 2, 2, 3)
 
-# print(t.count(2))
+print(t.count(2))
 
 """
 2
@@ -1345,15 +1345,15 @@ NameError
 # 74. WAP to find index position using tuple index()
 
 # SYNTAX:
-# tuple.index(value)
+tuple.index(value)
 
 # index of 30
 
 # (10,20,30)
 
-# t = (10, 20, 30)
+t = (10, 20, 30)
 
-# print(t.index(30))
+print(t.index(30))
 
 """
 2
@@ -1363,17 +1363,17 @@ NameError
 # 75. WAP to create single value tuple
 
 # SYNTAX:
-# (value,)
+(value,)
 
 # comma mandatory
 
 # (10,)
 
-# t = (10,)
+t = (10,)
 
-# print(t)
+print(t)
 
-# print(type(t))
+print(type(t))
 
 """
 (10,)
@@ -1386,12 +1386,12 @@ NameError
 # SYNTAX:
 # tuple1 + tuple2
 
-# (1,2) + (3,4)
+(1,2) + (3,4)
 
-# t1 = (1, 2)
-# t2 = (3, 4)
+t1 = (1, 2)
+t2 = (3, 4)
 
-# print(t1 + t2)
+print(t1 + t2)
 
 """
 (1, 2, 3, 4)
@@ -1405,11 +1405,11 @@ NameError
 
 # repeat tuple
 
-# (1,2) * 3
+(1,2) * 3
 
-# t = (1, 2)
+t = (1, 2)
 
-# print(t * 3)
+print(t * 3)
 
 """
 (1, 2, 1, 2, 1, 2)
@@ -1419,15 +1419,15 @@ NameError
 # 78. WAP to convert list into tuple
 
 # SYNTAX:
-# tuple(list)
+tuple(list)
 
 # [1,2,3] --> tuple
 
-# lst = [1, 2, 3]
+lst = [1, 2, 3]
 
-# t = tuple(lst)
+t = tuple(lst)
 
-# print(t)
+print(t)
 
 """
 (1, 2, 3)
@@ -1443,9 +1443,9 @@ NameError
 
 # ((1,2),(3,4))
 
-# t = ((1, 2), (3, 4))
+t = ((1, 2), (3, 4))
 
-# print(t[1][0])
+print(t[1][0])
 
 """
 3
@@ -1455,20 +1455,20 @@ NameError
 # 80. WAP to unpack nested tuple
 
 # SYNTAX:
-# (a,b),(c,d)=tuple
+(a,b),(c,d)=tuple
 
 # nested unpacking
 
 # ((1,2),(3,4))
 
-# t = ((1, 2), (3, 4))
+t = ((1, 2), (3, 4))
 
-# (a, b), (c, d) = t
+(a, b), (c, d) = t
 
-# print(a)
-# print(b)
-# print(c)
-# print(d)
+print(a)
+print(b)
+print(c)
+print(d)
 
 """
 1
@@ -1481,19 +1481,19 @@ NameError
 # 81. WAP to swap two variables using tuple unpacking
 
 # SYNTAX:
-# a,b=b,a
+a,b=b,a
 
 # swapping values
 
 # 10 ↔ 20
 
-# a = 10
-# b = 20
+a = 10
+b = 20
 
-# a, b = b, a
+a, b = b, a
 
-# print(a)
-# print(b)
+print(a)
+print(b)
 
 """
 20
@@ -1510,9 +1510,9 @@ NameError
 
 # (10,20,30)
 
-# t = (10, 20, 30)
+t = (10, 20, 30)
 
-# print(20 in t)
+print(20 in t)
 
 """
 True
@@ -1526,18 +1526,18 @@ True
 
 # vowels count
 
-# ('a','b','e','x')
+('a','b','e','x')
 
-# t = ('a', 'b', 'e', 'x')
+t = ('a', 'b', 'e', 'x')
 
-# count = 0
+count = 0
 
-# for i in t:
+for i in t:
 
-#     if i in "aeiouAEIOU":
-#         count += 1
+    if i in "aeiouAEIOU":
+        count += 1
 
-# print(count)
+print(count)
 
 """
 2
@@ -1547,15 +1547,15 @@ True
 # 84. WAP to find maximum value in tuple
 
 # SYNTAX:
-# max(tuple)
+max(tuple)
 
 # largest value
 
 # (10,50,20)
 
-# t = (10, 50, 20)
+t = (10, 50, 20)
 
-# print(max(t))
+print(max(t))
 
 """
 50
@@ -1565,15 +1565,15 @@ True
 # 85. WAP to find minimum value in tuple
 
 # SYNTAX:
-# min(tuple)
+min(tuple)
 
 # smallest value
 
 # (10,50,20)
 
-# t = (10, 50, 20)
+t = (10, 50, 20)
 
-# print(min(t))
+print(min(t))
 
 """
 10
@@ -1586,17 +1586,17 @@ True
 # 86. WAP to add single element into set using add()
 
 # SYNTAX:
-# set.add(value)
+set.add(value)
 
 # add one value
 
-# {1,2,3} + 4
+{1,2,3} + 4
 
-# s = {1, 2, 3}
+s = {1, 2, 3}
 
-# s.add(4)
+s.add(4)
 
-# print(s)
+print(s)
 
 """
 {1, 2, 3, 4}
@@ -1606,17 +1606,17 @@ True
 # 87. WAP to add multiple elements using update()
 
 # SYNTAX:
-# set.update(values)
+set.update(values)
 
 # multiple values added
 
-# {1,2} + 3,4,5
+{1,2} + 3,4,5
 
-# s = {1, 2}
+s = {1, 2}
 
-# s.update([3, 4, 5])
+s.update([3, 4, 5])
 
-# print(s)
+print(s)
 
 """
 {1, 2, 3, 4, 5}
@@ -1626,17 +1626,17 @@ True
 # 88. WAP to remove element using remove()
 
 # SYNTAX:
-# set.remove(value)
+set.remove(value)
 
 # removes exact value
 
-# {1,2,3}
+{1,2,3}
 
-# s = {1, 2, 3}
+s = {1, 2, 3}
 
-# s.remove(2)
+s.remove(2)
 
-# print(s)
+print(s)
 
 """
 {1, 3}
@@ -1646,17 +1646,17 @@ True
 # 89. WAP to remove random element using pop()
 
 # SYNTAX:
-# set.pop()
+set.pop()
 
 # random deletion
 
-# {10,20,30}
+{10,20,30}
 
-# s = {10, 20, 30}
+s = {10, 20, 30}
 
-# print(s.pop())
+print(s.pop())
 
-# print(s)
+print(s)
 
 """
 10
@@ -1667,17 +1667,17 @@ True
 # 90. WAP to clear complete set using clear()
 
 # SYNTAX:
-# set.clear()
+set.clear()
 
 # removes all elements
 
 # {1,2,3} --> {}
 
-# s = {1, 2, 3}
+s = {1, 2, 3}
 
-# s.clear()
+s.clear()
 
-# print(s)
+print(s)
 
 """
 set()
@@ -1687,17 +1687,17 @@ set()
 # 91. WAP to create set from list
 
 # SYNTAX:
-# set(list)
+set(list)
 
 # list --> set
 
-# [1,2,2,3]
+[1,2,2,3]
 
-# lst = [1, 2, 2, 3]
+lst = [1, 2, 2, 3]
 
-# s = set(lst)
+s = set(lst)
 
-# print(s)
+print(s)
 
 """
 {1, 2, 3}
@@ -1707,15 +1707,15 @@ set()
 # 92. WAP to remove duplicate values using set
 
 # SYNTAX:
-# list(set(list))
+list(set(list))
 
 # duplicates removed
 
-# [1,1,2,2,3]
+[1,1,2,2,3]
 
-# lst = [1, 1, 2, 2, 3]
+lst = [1, 1, 2, 2, 3]
 
-# print(list(set(lst)))
+print(list(set(lst)))
 
 """
 [1, 2, 3]
@@ -1725,17 +1725,17 @@ set()
 # 93. WAP to add tuple into set
 
 # SYNTAX:
-# set.add(tuple)
+set.add(tuple)
 
 # tuple allowed inside set
 
 # (1,2)
 
-# s = {10, 20}
+s = {10, 20}
 
-# s.add((1, 2))
+s.add((1, 2))
 
-# print(s)
+print(s)
 
 """
 {10, 20, (1, 2)}
@@ -1749,11 +1749,11 @@ set()
 
 # membership checking
 
-# {1,2,3}
+{1,2,3}
 
-# s = {1, 2, 3}
+s = {1, 2, 3}
 
-# print(2 in s)
+print(2 in s)
 
 """
 True
@@ -1763,16 +1763,16 @@ True
 # 95. WAP to union two sets
 
 # SYNTAX:
-# set1.union(set2)
+set1.union(set2)
 
 # all unique values
 
-# {1,2} U {2,3}
+{1,2} U {2,3}
 
-# s1 = {1, 2}
-# s2 = {2, 3}
+s1 = {1, 2}
+s2 = {2, 3}
 
-# print(s1.union(s2))
+print(s1.union(s2))
 
 """
 {1, 2, 3}
@@ -1782,16 +1782,16 @@ True
 # 96. WAP to find common elements between sets
 
 # SYNTAX:
-# set1.intersection(set2)
+set1.intersection(set2)
 
 # common values
 
 # {1,2,3} ∩ {2,3,4}
 
-# s1 = {1, 2, 3}
-# s2 = {2, 3, 4}
+s1 = {1, 2, 3}
+s2 = {2, 3, 4}
 
-# print(s1.intersection(s2))
+print(s1.intersection(s2))
 
 """
 {2, 3}
@@ -1801,16 +1801,16 @@ True
 # 97. WAP to find difference between sets
 
 # SYNTAX:
-# set1.difference(set2)
+set1.difference(set2)
 
 # values only in first set
 
-# {1,2,3} - {2,3}
+{1,2,3} - {2,3}
 
-# s1 = {1, 2, 3}
-# s2 = {2, 3}
+s1 = {1, 2, 3}
+s2 = {2, 3}
 
-# print(s1.difference(s2))
+print(s1.difference(s2))
 
 """
 {1}
@@ -1820,18 +1820,18 @@ True
 # 98. WAP to remove all elements one by one using pop()
 
 # SYNTAX:
-# while len(set)>0:
-#     set.pop()
+while len(set)>0:
+    set.pop()
 
 # popping repeatedly
 
-# {1,2,3}
+{1,2,3}
 
-# s = {1, 2, 3}
+s = {1, 2, 3}
 
-# while len(s) > 0:
+while len(s) > 0:
 
-#     print(s.pop())
+    print(s.pop())
 
 """
 1
@@ -1845,11 +1845,11 @@ True
 # SYNTAX:
 # duplicates automatically removed
 
-# {1,1,2,2}
+{1,1,2,2}
 
-# s = {1, 1, 2, 2, 3}
+s = {1, 1, 2, 2, 3}
 
-# print(s)
+print(s)
 
 """
 {1, 2, 3}
@@ -1859,14 +1859,14 @@ True
 # 100. WAP to create empty set correctly
 
 # SYNTAX:
-# set()
+set()
 
 # {} --> dictionary
 # set() --> empty set
 
-# s = set()
+s = set()
 
-# print(type(s))
+print(type(s))
 
 """
 <class 'set'>
@@ -1880,16 +1880,16 @@ True
 # 101. WAP to create dictionary using key-value pairs
 
 # SYNTAX:
-# {key:value}
+{key:value}
 
 # dictionary creation
 
 # name --> python
 # version --> 3
 
-# d = {"name": "python", "version": 3}
+d = {"name": "python", "version": 3}
 
-# print(d)
+print(d)
 
 """
 {'name': 'python', 'version': 3}
@@ -1899,13 +1899,13 @@ True
 # 102. WAP to access all keys using keys()
 
 # SYNTAX:
-# dictionary.keys()
+dictionary.keys()
 
 # returns all keys
 
-# d = {"a": 1, "b": 2, "c": 3}
+d = {"a": 1, "b": 2, "c": 3}
 
-# print(d.keys())
+print(d.keys())
 
 """
 dict_keys(['a', 'b', 'c'])
@@ -1915,13 +1915,13 @@ dict_keys(['a', 'b', 'c'])
 # 103. WAP to access all values using values()
 
 # SYNTAX:
-# dictionary.values()
+dictionary.values()
 
 # returns all values
 
-# d = {"a": 1, "b": 2, "c": 3}
+d = {"a": 1, "b": 2, "c": 3}
 
-# print(d.values())
+print(d.values())
 
 """
 dict_values([1, 2, 3])
@@ -1931,13 +1931,13 @@ dict_values([1, 2, 3])
 # 104. WAP to access all items using items()
 
 # SYNTAX:
-# dictionary.items()
+dictionary.items()
 
 # returns key-value pairs
 
-# d = {"a": 1, "b": 2}
+d = {"a": 1, "b": 2}
 
-# print(d.items())
+print(d.items())
 
 """
 dict_items([('a', 1), ('b', 2)])
@@ -1947,13 +1947,13 @@ dict_items([('a', 1), ('b', 2)])
 # 105. WAP to get value using get()
 
 # SYNTAX:
-# dictionary.get(key)
+dictionary.get(key)
 
 # gets value using key
 
-# d = {"name": "python"}
+d = {"name": "python"}
 
-# print(d.get("name"))
+print(d.get("name"))
 
 """
 python
@@ -1963,18 +1963,18 @@ python
 # 106. WAP to update dictionary using update()
 
 # SYNTAX:
-# dictionary.update(other_dictionary)
+dictionary.update(other_dictionary)
 
 # updates dictionary
 
-# d = {"a":1}
+d = {"a":1}
 # add b:2
 
-# d = {"a": 1}
+d = {"a": 1}
 
-# d.update({"b": 2})
+d.update({"b": 2})
 
-# print(d)
+print(d)
 
 """
 {'a': 1, 'b': 2}
@@ -1984,17 +1984,17 @@ python
 # 107. WAP to add default value using setdefault()
 
 # SYNTAX:
-# dictionary.setdefault(key,value)
+dictionary.setdefault(key,value)
 
 # adds if key not present
 
-# d = {"a":1}
+d = {"a":1}
 
-# d = {"a": 1}
+d = {"a": 1}
 
-# d.setdefault("b", 2)
+d.setdefault("b", 2)
 
-# print(d)
+print(d)
 
 """
 {'a': 1, 'b': 2}
@@ -2004,17 +2004,17 @@ python
 # 108. WAP to create dictionary using fromkeys()
 
 # SYNTAX:
-# dict.fromkeys(keys,value)
+dict.fromkeys(keys,value)
 
 # same value for all keys
 
 # a,b,c --> 0
 
-# keys = ["a", "b", "c"]
+keys = ["a", "b", "c"]
 
-# d = dict.fromkeys(keys, 0)
+d = dict.fromkeys(keys, 0)
 
-# print(d)
+print(d)
 
 """
 {'a': 0, 'b': 0, 'c': 0}
@@ -2024,17 +2024,17 @@ python
 # 109. WAP to remove value using pop()
 
 # SYNTAX:
-# dictionary.pop(key)
+dictionary.pop(key)
 
 # removes given key
 
-# d = {"a":1,"b":2}
+d = {"a":1,"b":2}
 
-# d = {"a": 1, "b": 2}
+d = {"a": 1, "b": 2}
 
-# d.pop("a")
+d.pop("a")
 
-# print(d)
+print(d)
 
 """
 {'b': 2}
@@ -2044,17 +2044,17 @@ python
 # 110. WAP to remove last inserted item using popitem()
 
 # SYNTAX:
-# dictionary.popitem()
+dictionary.popitem()
 
 # removes last pair
 
-# d = {"a":1,"b":2}
+d = {"a":1,"b":2}
 
-# d = {"a": 1, "b": 2}
+d = {"a": 1, "b": 2}
 
-# d.popitem()
+d.popitem()
 
-# print(d)
+print(d)
 
 """
 {'a': 1}
@@ -2064,17 +2064,17 @@ python
 # 111. WAP to clear dictionary using clear()
 
 # SYNTAX:
-# dictionary.clear()
+dictionary.clear()
 
 # removes all items
 
-# d = {"a":1,"b":2}
+d = {"a":1,"b":2}
 
-# d = {"a": 1, "b": 2}
+d = {"a": 1, "b": 2}
 
-# d.clear()
+d.clear()
 
-# print(d)
+print(d)
 
 """
 {}
@@ -2090,11 +2090,11 @@ python
 
 # d["c"]=3
 
-# d = {"a": 1}
+d = {"a": 1}
 
 # d["b"] = 2
 
-# print(d)
+print(d)
 
 """
 {'a': 1, 'b': 2}
@@ -2104,19 +2104,19 @@ python
 # 113. WAP to merge two dictionaries
 
 # SYNTAX:
-# d1.update(d2)
+d1.update(d2)
 
 # combines dictionaries
 
-# d1={"a":1}
-# d2={"b":2}
+d1={"a":1}
+d2={"b":2}
 
-# d1 = {"a": 1}
-# d2 = {"b": 2}
+d1 = {"a": 1}
+d2 = {"b": 2}
 
-# d1.update(d2)
+d1.update(d2)
 
-# print(d1)
+print(d1)
 
 """
 {'a': 1, 'b': 2}
@@ -2126,23 +2126,23 @@ python
 # 114. WAP to count frequency of characters using dictionary
 
 # SYNTAX:
-# dictionary[char]=count
+dictionary[char]=count
 
 # aabcc
 
-# a=2
-# b=1
-# c=2
+a=2
+b=1
+c=2
 
-# s = "aabcc"
+s = "aabcc"
 
-# d = {}
+d = {}
 
-# for i in s:
+for i in s:
 
-#     d[i] = s.count(i)
+    d[i] = s.count(i)
 
-# print(d)
+print(d)
 
 """
 {'a': 2, 'b': 1, 'c': 2}
@@ -2152,18 +2152,18 @@ python
 # 115. WAP to create dictionary from two lists
 
 # SYNTAX:
-# dict(zip(list1,list2))
+dict(zip(list1,list2))
 
 # keys + values
 
 # names + marks
 
-# keys = ["a", "b", "c"]
-# values = [10, 20, 30]
+keys = ["a", "b", "c"]
+values = [10, 20, 30]
 
-# d = dict(zip(keys, values))
+d = dict(zip(keys, values))
 
-# print(d)
+print(d)
 
 """
 {'a': 10, 'b': 20, 'c': 30}
@@ -2179,11 +2179,11 @@ python
 
 # marks["python"]=95
 
-# marks = {"python": 80, "java": 70}
+marks = {"python": 80, "java": 70}
 
 # marks["python"] = 95
 
-# print(marks)
+print(marks)
 
 """
 {'python': 95, 'java': 70}
@@ -2193,19 +2193,19 @@ python
 # 117. WAP to store square values in dictionary
 
 # SYNTAX:
-# dictionary[number]=number**2
+dictionary[number]=number**2
 
 # 1:1
 # 2:4
 # 3:9
 
-# d = {}
+d = {}
 
-# for i in range(1, 6):
+for i in range(1, 6):
 
-#     d[i] = i ** 2
+    d[i] = i ** 2
 
-# print(d)
+print(d)
 
 """
 {1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
@@ -2215,19 +2215,19 @@ python
 # 118. WAP to store cube values in dictionary
 
 # SYNTAX:
-# dictionary[number]=number**3
+dictionary[number]=number**3
 
 # 1:1
 # 2:8
 # 3:27
 
-# d = {}
+d = {}
 
-# for i in range(1, 6):
+for i in range(1, 6):
 
-#     d[i] = i ** 3
+    d[i] = i ** 3
 
-# print(d)
+print(d)
 
 """
 {1: 1, 2: 8, 3: 27, 4: 64, 5: 125}
@@ -2241,11 +2241,11 @@ python
 
 # membership checking
 
-# d = {"a":1,"b":2}
+d = {"a":1,"b":2}
 
-# d = {"a": 1, "b": 2}
+d = {"a": 1, "b": 2}
 
-# print("a" in d)
+print("a" in d)
 
 """
 True
@@ -2255,18 +2255,18 @@ True
 # 120. WAP to remove all items one by one
 
 # SYNTAX:
-# while len(dictionary)>0:
-#     dictionary.popitem()
+while len(dictionary)>0:
+    dictionary.popitem()
 
 # removes repeatedly
 
-# d = {"a":1,"b":2,"c":3}
+d = {"a":1,"b":2,"c":3}
 
-# d = {"a": 1, "b": 2, "c": 3}
+d = {"a": 1, "b": 2, "c": 3}
 
-# while len(d) > 0:
+while len(d) > 0:
 
-#     print(d.popitem())
+    print(d.popitem())
 
 """
 ('c', 3)
@@ -2278,18 +2278,18 @@ True
 # 121. WAP to create nested dictionary
 
 # SYNTAX:
-# {key:{inner_key:value}}
+{key:{inner_key:value}}
 
 # dictionary inside dictionary
 
 # student details
 
-# d = {
-#     "student1": {"name": "python", "marks": 90},
-#     "student2": {"name": "java", "marks": 80}
-# }
+d = {
+    "student1": {"name": "python", "marks": 90},
+    "student2": {"name": "java", "marks": 80}
+}
 
-# print(d)
+print(d)
 
 """
 {'student1': {'name': 'python', 'marks': 90}, 'student2': {'name': 'java', 'marks': 80}}
@@ -2305,11 +2305,11 @@ True
 
 # d["student1"]["marks"]
 
-# d = {
-#     "student1": {"name": "python", "marks": 90}
-# }
+d = {
+    "student1": {"name": "python", "marks": 90}
+}
 
-# print(d["student1"]["marks"])
+print(d["student1"]["marks"])
 
 """
 90
@@ -2319,15 +2319,15 @@ True
 # 123. WAP to convert keys into list
 
 # SYNTAX:
-# list(dictionary.keys())
+list(dictionary.keys())
 
 # keys --> list
 
-# d={"a":1,"b":2}
+d={"a":1,"b":2}
 
-# d = {"a": 1, "b": 2}
+d = {"a": 1, "b": 2}
 
-# print(list(d.keys()))
+print(list(d.keys()))
 
 """
 ['a', 'b']
@@ -2337,15 +2337,15 @@ True
 # 124. WAP to convert values into tuple
 
 # SYNTAX:
-# tuple(dictionary.values())
+tuple(dictionary.values())
 
 # values --> tuple
 
-# d={"a":1,"b":2}
+d={"a":1,"b":2}
 
-# d = {"a": 1, "b": 2}
+d = {"a": 1, "b": 2}
 
-# print(tuple(d.values()))
+print(tuple(d.values()))
 
 """
 (1, 2)
@@ -2355,15 +2355,15 @@ True
 # 125. WAP to sort dictionary keys
 
 # SYNTAX:
-# sorted(dictionary.keys())
+sorted(dictionary.keys())
 
 # alphabetical sorting
 
 # c,a,b
 
-# d = {"c": 3, "a": 1, "b": 2}
+d = {"c": 3, "a": 1, "b": 2}
 
-# print(sorted(d.keys()))
+print(sorted(d.keys()))
 
 """
 ['a', 'b', 'c']
@@ -2383,10 +2383,10 @@ True
 
 # hello + world
 
-# s1 = "hello "
-# s2 = "world"
+s1 = "hello "
+s2 = "world"
 
-# print(s1 + s2)
+print(s1 + s2)
 
 """
 hello world
@@ -2400,12 +2400,12 @@ hello world
 
 # combines lists
 
-# [1,2] + [3,4]
+[1,2] + [3,4]
 
-# l1 = [1, 2]
-# l2 = [3, 4]
+l1 = [1, 2]
+l2 = [3, 4]
 
-# print(l1 + l2)
+print(l1 + l2)
 
 """
 [1, 2, 3, 4]
@@ -2419,12 +2419,12 @@ hello world
 
 # combines tuples
 
-# (1,2) + (3,4)
+(1,2) + (3,4)
 
-# t1 = (1, 2)
-# t2 = (3, 4)
+t1 = (1, 2)
+t2 = (3, 4)
 
-# print(t1 + t2)
+print(t1 + t2)
 
 """
 (1, 2, 3, 4)
@@ -2438,12 +2438,12 @@ hello world
 
 # number --> string
 
-# age = 20
+age = 20
 
-# s = "Age is "
-# n = 20
+s = "Age is "
+n = 20
 
-# print(s + str(n))
+print(s + str(n))
 
 """
 Age is 20
@@ -2457,12 +2457,12 @@ Age is 20
 
 # tuple converted into list
 
-# [1,2] + (3,4)
+[1,2] + (3,4)
 
-# l = [1, 2]
-# t = (3, 4)
+l = [1, 2]
+t = (3, 4)
 
-# print(l + list(t))
+print(l + list(t))
 
 """
 [1, 2, 3, 4]
@@ -2476,12 +2476,12 @@ Age is 20
 
 # list converted into tuple
 
-# (1,2) + [3,4]
+(1,2) + [3,4]
 
-# t = (1, 2)
-# l = [3, 4]
+t = (1, 2)
+l = [3, 4]
 
-# print(t + tuple(l))
+print(t + tuple(l))
 
 """
 (1, 2, 3, 4)
@@ -2491,16 +2491,16 @@ Age is 20
 # 132. WAP to concatenate set with set
 
 # SYNTAX:
-# set1.union(set2)
+set1.union(set2)
 
 # combines unique values
 
-# {1,2} + {2,3}
+{1,2} + {2,3}
 
-# s1 = {1, 2}
-# s2 = {2, 3}
+s1 = {1, 2}
+s2 = {2, 3}
 
-# print(s1.union(s2))
+print(s1.union(s2))
 
 """
 {1, 2, 3}
@@ -2510,18 +2510,18 @@ Age is 20
 # 133. WAP to concatenate dictionary with dictionary
 
 # SYNTAX:
-# d1.update(d2)
+d1.update(d2)
 
 # combines dictionaries
 
-# {"a":1} + {"b":2}
+{"a":1} + {"b":2}
 
-# d1 = {"a": 1}
-# d2 = {"b": 2}
+d1 = {"a": 1}
+d2 = {"b": 2}
 
-# d1.update(d2)
+d1.update(d2)
 
-# print(d1)
+print(d1)
 
 """
 {'a': 1, 'b': 2}
@@ -2535,12 +2535,12 @@ Age is 20
 
 # nested list joining
 
-# [[1,2]] + [[3,4]]
+[[1,2]] + [[3,4]]
 
-# l1 = [[1, 2]]
-# l2 = [[3, 4]]
+l1 = [[1, 2]]
+l2 = [[3, 4]]
 
-# print(l1 + l2)
+print(l1 + l2)
 
 """
 [[1, 2], [3, 4]]
@@ -2554,11 +2554,11 @@ Age is 20
 
 # list --> string
 
-# ["python","java"]
+["python","java"]
 
-# lst = ["python", "java", "c"]
+lst = ["python", "java", "c"]
 
-# print(" ".join(lst))
+print(" ".join(lst))
 
 """
 python java c
@@ -2572,13 +2572,13 @@ python java c
 
 # multiple tuple joining
 
-# (1,2)+(3,4)+(5,6)
+(1,2)+(3,4)+(5,6)
 
-# t1 = (1, 2)
-# t2 = (3, 4)
-# t3 = (5, 6)
+t1 = (1, 2)
+t2 = (3, 4)
+t3 = (5, 6)
 
-# print(t1 + t2 + t3)
+print(t1 + t2 + t3)
 
 """
 (1, 2, 3, 4, 5, 6)
@@ -2594,10 +2594,10 @@ python java c
 
 # abc + @gmail.com
 
-# username = "abc"
-# domain = "@gmail.com"
+username = "abc"
+domain = "@gmail.com"
 
-# print(username + domain)
+print(username + domain)
 
 """
 abc@gmail.com
@@ -2613,10 +2613,10 @@ abc@gmail.com
 
 # john + doe
 
-# first = "John"
-# last = "Doe"
+first = "John"
+last = "Doe"
 
-# print(first + " " + last)
+print(first + " " + last)
 
 """
 John Doe
@@ -2626,18 +2626,18 @@ John Doe
 # 139. WAP to concatenate two dictionaries using update()
 
 # SYNTAX:
-# dictionary.update(other_dictionary)
+dictionary.update(other_dictionary)
 
 # merge dictionaries
 
-# {"x":1}+{"y":2}
+{"x":1}+{"y":2}
 
-# d1 = {"x": 1}
-# d2 = {"y": 2}
+d1 = {"x": 1}
+d2 = {"y": 2}
 
-# d1.update(d2)
+d1.update(d2)
 
-# print(d1)
+print(d1)
 
 """
 {'x': 1, 'y': 2}
@@ -2654,17 +2654,17 @@ John Doe
 
 # tuple + list
 
-# t = (1, 2)
-# l = [3, 4]
+t = (1, 2)
+l = [3, 4]
 
-# print(t + tuple(l))
+print(t + tuple(l))
 
 # string + number
 
-# s = "Total = "
-# n = 500
+s = "Total = "
+n = 500
 
-# print(s + str(n))
+print(s + str(n))
 
 """
 (1, 2, 3, 4)
@@ -2685,9 +2685,9 @@ Total = 500
 
 # hi * 3
 
-# s = "hi "
+s = "hi "
 
-# print(s * 3)
+print(s * 3)
 
 """
 hi hi hi 
@@ -2701,11 +2701,11 @@ hi hi hi
 
 # repeats list
 
-# [1,2] * 3
+[1,2] * 3
 
-# lst = [1, 2]
+lst = [1, 2]
 
-# print(lst * 3)
+print(lst * 3)
 
 """
 [1, 2, 1, 2, 1, 2]
@@ -2719,11 +2719,11 @@ hi hi hi
 
 # repeats tuple
 
-# (1,2) * 2
+(1,2) * 2
 
-# t = (1, 2)
+t = (1, 2)
 
-# print(t * 2)
+print(t * 2)
 
 """
 (1, 2, 1, 2)
@@ -2737,11 +2737,11 @@ hi hi hi
 
 # repeats nested list
 
-# [[1,2]] * 3
+[[1,2]] * 3
 
-# lst = [[1, 2]]
+lst = [[1, 2]]
 
-# print(lst * 3)
+print(lst * 3)
 
 """
 [[1, 2], [1, 2], [1, 2]]
@@ -2757,9 +2757,9 @@ hi hi hi
 
 # *-*-*-*
 
-# pattern = "*-"
+pattern = "*-"
 
-# print(pattern * 5)
+print(pattern * 5)
 
 """
 *-*-*-*-*-
@@ -2777,13 +2777,13 @@ hi hi hi
 # **
 # ***
 
-# i = 1
+i = 1
 
-# while i <= 5:
+while i <= 5:
 
-#     print("*" * i)
+    print("*" * i)
 
-#     i += 1
+    i += 1
 
 """
 *
@@ -2797,15 +2797,15 @@ hi hi hi
 # 147. WAP to create repeated zeros list
 
 # SYNTAX:
-# [value] * number
+[value] * number
 
 # repeated zeros
 
-# [0]*5
+[0]*5
 
-# lst = [0] * 5
+lst = [0] * 5
 
-# print(lst)
+print(lst)
 
 """
 [0, 0, 0, 0, 0]
@@ -2815,15 +2815,15 @@ hi hi hi
 # 148. WAP to create repeated boolean list
 
 # SYNTAX:
-# [True] * number
+[True] * number
 
 # repeated booleans
 
-# [True,True]
+[True,True]
 
-# lst = [True] * 4
+lst = [True] * 4
 
-# print(lst)
+print(lst)
 
 """
 [True, True, True, True]
@@ -2837,11 +2837,11 @@ hi hi hi
 
 # repeated tuple numbers
 
-# (5,6) * 3
+(5,6) * 3
 
-# t = (5, 6)
+t = (5, 6)
 
-# print(t * 3)
+print(t * 3)
 
 """
 (5, 6, 5, 6, 5, 6)
@@ -2855,11 +2855,11 @@ hi hi hi
 
 # repeated string list
 
-# ["hi"] * 4
+["hi"] * 4
 
-# lst = ["hi"]
+lst = ["hi"]
 
-# print(lst * 4)
+print(lst * 4)
 
 """
 ['hi', 'hi', 'hi', 'hi']
@@ -2873,11 +2873,11 @@ hi hi hi
 
 # replication not supported
 
-# {1,2} * 2
+{1,2} * 2
 
-# s = {1, 2}
+s = {1, 2}
 
-# print(s * 2)
+print(s * 2)
 
 """
 TypeError:
@@ -2892,11 +2892,11 @@ unsupported operand type(s) for *: 'set' and 'int'
 
 # replication not supported
 
-# {"a":1} * 2
+{"a":1} * 2
 
-# d = {"a": 1}
+d = {"a": 1}
 
-# print(d * 2)
+print(d * 2)
 
 """
 TypeError:
@@ -2913,9 +2913,9 @@ unsupported operand type(s) for *: 'dict' and 'int'
 
 # "" * 5
 
-# s = ""
+s = ""
 
-# print(s * 5)
+print(s * 5)
 
 """
 
@@ -2925,15 +2925,15 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 154. WAP to replicate list containing mutable elements
 
 # SYNTAX:
-# [mutable_element] * number
+[mutable_element] * number
 
 # repeated inner list reference
 
-# [[0]] * 3
+[[0]] * 3
 
-# lst = [[0]] * 3
+lst = [[0]] * 3
 
-# print(lst)
+print(lst)
 
 """
 [[0], [0], [0]]
@@ -2943,15 +2943,15 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 155. WAP to create matrix using replication
 
 # SYNTAX:
-# [[value]*columns]*rows
+[[value]*columns]*rows
 
 # matrix creation
 
 # 3x3 matrix
 
-# matrix = [[0] * 3] * 3
+matrix = [[0] * 3] * 3
 
-# print(matrix)
+print(matrix)
 
 """
 [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
@@ -2965,18 +2965,18 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 156. WAP to perform normal assignment copy
 
 # SYNTAX:
-# copy = original
+copy = original
 
 # both variables point to same object
 
-# lst = [1,2,3]
+lst = [1,2,3]
 
-# lst1 = [1, 2, 3]
+lst1 = [1, 2, 3]
 
-# lst2 = lst1
+lst2 = lst1
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [1, 2, 3]
@@ -2987,20 +2987,20 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 157. WAP to check changes reflected in normal copy
 
 # SYNTAX:
-# copied_variable = original_variable
+copied_variable = original_variable
 
 # changes reflect in both
 
 # append in one affects other
 
-# lst1 = [1, 2, 3]
+lst1 = [1, 2, 3]
 
-# lst2 = lst1
+lst2 = lst1
 
-# lst2.append(4)
+lst2.append(4)
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [1, 2, 3, 4]
@@ -3011,18 +3011,18 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 158. WAP to perform shallow copy using copy()
 
 # SYNTAX:
-# list.copy()
+list.copy()
 
 # creates separate outer object
 
-# lst1.copy()
+lst1.copy()
 
-# lst1 = [1, 2, 3]
+lst1 = [1, 2, 3]
 
-# lst2 = lst1.copy()
+lst2 = lst1.copy()
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [1, 2, 3]
@@ -3033,20 +3033,20 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 159. WAP to check shallow copy with nested list
 
 # SYNTAX:
-# shallow_copy = list.copy()
+shallow_copy = list.copy()
 
 # inner objects shared
 
 # nested list changes reflect
 
-# lst1 = [[1, 2], [3, 4]]
+lst1 = [[1, 2], [3, 4]]
 
-# lst2 = lst1.copy()
+lst2 = lst1.copy()
 
-# lst2[0].append(100)
+lst2[0].append(100)
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [[1, 2, 100], [3, 4]]
@@ -3057,20 +3057,20 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 160. WAP to perform deep copy using deepcopy()
 
 # SYNTAX:
-# copy.deepcopy(object)
+copy.deepcopy(object)
 
 # copies completely
 
 # nested objects independent
 
-# import copy
+import copy
 
-# lst1 = [[1, 2], [3, 4]]
+lst1 = [[1, 2], [3, 4]]
 
-# lst2 = copy.deepcopy(lst1)
+lst2 = copy.deepcopy(lst1)
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [[1, 2], [3, 4]]
@@ -3081,22 +3081,22 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 161. WAP to check deep copy with nested list
 
 # SYNTAX:
-# copy.deepcopy(object)
+copy.deepcopy(object)
 
 # changes do not reflect
 
 # independent nested objects
 
-# import copy
+import copy
 
-# lst1 = [[1, 2], [3, 4]]
+lst1 = [[1, 2], [3, 4]]
 
-# lst2 = copy.deepcopy(lst1)
+lst2 = copy.deepcopy(lst1)
 
-# lst2[0].append(100)
+lst2[0].append(100)
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [[1, 2], [3, 4]]
@@ -3107,21 +3107,21 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 162. WAP to compare memory addresses using id()
 
 # SYNTAX:
-# id(variable)
+id(variable)
 
 # checks memory address
 
 # same or different object
 
-# lst1 = [1, 2]
+lst1 = [1, 2]
 
-# lst2 = lst1
+lst2 = lst1
 
-# lst3 = lst1.copy()
+lst3 = lst1.copy()
 
-# print(id(lst1))
-# print(id(lst2))
-# print(id(lst3))
+print(id(lst1))
+print(id(lst2))
+print(id(lst3))
 
 """
 140245678900
@@ -3139,11 +3139,11 @@ unsupported operand type(s) for *: 'dict' and 'int'
 
 # full list copy
 
-# lst1 = [1, 2, 3]
+lst1 = [1, 2, 3]
 
-# lst2 = lst1[:]
+lst2 = lst1[:]
 
-# print(lst2)
+print(lst2)
 
 """
 [1, 2, 3]
@@ -3153,17 +3153,17 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 164. WAP to copy tuple
 
 # SYNTAX:
-# tuple(tuple_name)
+tuple(tuple_name)
 
 # immutable copy
 
 # tuple remains same
 
-# t1 = (1, 2, 3)
+t1 = (1, 2, 3)
 
-# t2 = tuple(t1)
+t2 = tuple(t1)
 
-# print(t2)
+print(t2)
 
 """
 (1, 2, 3)
@@ -3173,17 +3173,17 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 165. WAP to copy set using copy()
 
 # SYNTAX:
-# set.copy()
+set.copy()
 
 # set copy creation
 
-# s1.copy()
+s1.copy()
 
-# s1 = {1, 2, 3}
+s1 = {1, 2, 3}
 
-# s2 = s1.copy()
+s2 = s1.copy()
 
-# print(s2)
+print(s2)
 
 """
 {1, 2, 3}
@@ -3193,17 +3193,17 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 166. WAP to copy dictionary using copy()
 
 # SYNTAX:
-# dictionary.copy()
+dictionary.copy()
 
 # shallow dictionary copy
 
-# d1.copy()
+d1.copy()
 
-# d1 = {"a": 1, "b": 2}
+d1 = {"a": 1, "b": 2}
 
-# d2 = d1.copy()
+d2 = d1.copy()
 
-# print(d2)
+print(d2)
 
 """
 {'a': 1, 'b': 2}
@@ -3219,14 +3219,14 @@ unsupported operand type(s) for *: 'dict' and 'int'
 
 # d2["c"]=3
 
-# d1 = {"a": 1}
+d1 = {"a": 1}
 
-# d2 = d1.copy()
+d2 = d1.copy()
 
 # d2["b"] = 2
 
-# print(d1)
-# print(d2)
+print(d1)
+print(d2)
 
 """
 {'a': 1}
@@ -3237,19 +3237,19 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 168. WAP to copy nested dictionary
 
 # SYNTAX:
-# copy.deepcopy(dictionary)
+copy.deepcopy(dictionary)
 
 # complete nested copy
 
 # nested dictionaries independent
 
-# import copy
+import copy
 
-# d1 = {"a": {"x": 1}}
+d1 = {"a": {"x": 1}}
 
-# d2 = copy.deepcopy(d1)
+d2 = copy.deepcopy(d1)
 
-# print(d2)
+print(d2)
 
 """
 {'a': {'x': 1}}
@@ -3259,24 +3259,24 @@ unsupported operand type(s) for *: 'dict' and 'int'
 # 169. WAP to compare shallow copy and deep copy
 
 # SYNTAX:
-# copy.copy()
-# copy.deepcopy()
+copy.copy()
+copy.deepcopy()
 
 # shallow shares inner objects
 # deep creates new inner objects
 
-# import copy
+import copy
 
-# lst1 = [[1, 2]]
+lst1 = [[1, 2]]
 
-# shallow = copy.copy(lst1)
-# deep = copy.deepcopy(lst1)
+shallow = copy.copy(lst1)
+deep = copy.deepcopy(lst1)
 
-# shallow[0].append(10)
+shallow[0].append(10)
 
-# print(lst1)
-# print(shallow)
-# print(deep)
+print(lst1)
+print(shallow)
+print(deep)
 
 """
 [[1, 2, 10]]
@@ -3294,13 +3294,13 @@ unsupported operand type(s) for *: 'dict' and 'int'
 
 # append modifies object
 
-# lst1 = [1, 2]
+lst1 = [1, 2]
 
-# lst2 = lst1
+lst2 = lst1
 
-# lst2.append(3)
+lst2.append(3)
 
-# print(lst1)
+print(lst1)
 
 """
 [1, 2, 3]
@@ -3316,14 +3316,14 @@ unsupported operand type(s) for *: 'dict' and 'int'
 
 # new object creation
 
-# s1 = "hello"
+s1 = "hello"
 
-# s2 = s1
+s2 = s1
 
-# s2 = s2 + " world"
+s2 = s2 + " world"
 
-# print(s1)
-# print(s2)
+print(s1)
+print(s2)
 
 """
 hello
@@ -3334,22 +3334,22 @@ hello world
 # 172. WAP to create independent nested list using deep copy
 
 # SYNTAX:
-# copy.deepcopy(list)
+copy.deepcopy(list)
 
 # nested lists independent
 
 # no shared references
 
-# import copy
+import copy
 
-# lst1 = [[1], [2]]
+lst1 = [[1], [2]]
 
-# lst2 = copy.deepcopy(lst1)
+lst2 = copy.deepcopy(lst1)
 
-# lst2[0].append(100)
+lst2[0].append(100)
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [[1], [2]]
@@ -3360,20 +3360,20 @@ hello world
 # 173. WAP to check copied list after append()
 
 # SYNTAX:
-# copied_list.append(value)
+copied_list.append(value)
 
 # append in copied list
 
 # original unchanged
 
-# lst1 = [1, 2]
+lst1 = [1, 2]
 
-# lst2 = lst1.copy()
+lst2 = lst1.copy()
 
-# lst2.append(3)
+lst2.append(3)
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 """
 [1, 2]
@@ -3384,20 +3384,20 @@ hello world
 # 174. WAP to check copied list after remove()
 
 # SYNTAX:
-# copied_list.remove(value)
+copied_list.remove(value)
 
 # remove in copied list
 
 # original unchanged
 
-# lst1 = [1, 2, 3]
+lst1 = [1, 2, 3]
 
-# lst2 = lst1.copy()
+lst2 = lst1.copy()
 
-# lst2.remove(2)
+lst2.remove(2)
 
-# print(lst1)
-# print(lst2)
+print(lst1)
+print(lst2)
 
 
 """
@@ -3409,22 +3409,22 @@ hello world
 # 175. WAP to copy list manually using loop
 
 # SYNTAX:
-# for item in list:
-#     new_list.append(item)
+for item in list:
+    new_list.append(item)
 
 # manual copying
 
 # append each item
 
-# lst1 = [1, 2, 3]
+lst1 = [1, 2, 3]
 
-# lst2 = []
+lst2 = []
 
-# for i in lst1:
+for i in lst1:
 
-#     lst2.append(i)
+    lst2.append(i)
 
-# print(lst2)
+print(lst2)
 
 """
 [1, 2, 3]

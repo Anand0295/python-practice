@@ -3,7 +3,7 @@
 #      |  Outer True Statement    |
 #      |  Block (TSB)             |
 #      |--------------------------|
-#
+
 #      if inner_condition:
 #          |----------------------|
 #          |  Inner True          |

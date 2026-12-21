@@ -42,10 +42,10 @@
 
 # FORMULA:
 # print when:
-# i == 0
-# j == 0
-# i == no-1
-# j == no-1
+i == 0
+j == 0
+i == no-1
+j == no-1
 
 # DIAGRAM:
 """
@@ -57,7 +57,7 @@
 """
 
 # CODE STRUCTURE:
-# if i==0 or j==0 or i==no-1 or j==no-1
+if i==0 or j==0 or i==no-1 or j==no-1:
 
 # QUESTIONS:
 # 6. WAP to print hollow square
@@ -73,8 +73,8 @@
 
 # FORMULA:
 # print when:
-# i == no//2
-# j == no//2
+i == no//2
+j == no//2
 
 # DIAGRAM:
 """
@@ -86,7 +86,7 @@
 """
 
 # CODE STRUCTURE:
-# if i==no//2 or j==no//2
+if i==no//2 or j==no//2
 
 # QUESTIONS:
 # 11. WAP to print plus pattern
@@ -102,7 +102,7 @@
 
 # FORMULA:
 # print when:
-# i == j
+i == j
 
 # DIAGRAM:
 """
@@ -114,7 +114,7 @@
 """
 
 # CODE STRUCTURE:
-# if i==j
+if i==j
 
 # QUESTIONS:
 # 16. WAP to print left diagonal
@@ -142,7 +142,7 @@
 """
 
 # CODE STRUCTURE:
-# if i+j==no-1
+if i+j==no-1
 
 # QUESTIONS:
 # 21. WAP to print right diagonal
@@ -158,7 +158,7 @@
 
 # FORMULA:
 # print when:
-# i == j
+i == j
 # i + j == no-1
 
 # DIAGRAM:
@@ -171,7 +171,7 @@
 """
 
 # CODE STRUCTURE:
-# if i==j or i+j==no-1
+if i==j or i+j==no-1
 
 # QUESTIONS:
 # 26. WAP to print X pattern
@@ -199,7 +199,7 @@
 """
 
 # CODE STRUCTURE:
-# if i>=j
+if i>=j
 
 # QUESTIONS:
 # 31. WAP to print left triangle
@@ -227,7 +227,7 @@
 """
 
 # CODE STRUCTURE:
-# if i+j<=no-1
+if i+j<=no-1
 
 # QUESTIONS:
 # 36. WAP to print reverse left triangle
@@ -242,8 +242,8 @@
 # ============================================================
 
 # FORMULA:
-# spaces = no-i
-# stars = i
+spaces = no-i
+stars = i
 
 # DIAGRAM:
 """
@@ -255,8 +255,8 @@
 """
 
 # CODE STRUCTURE:
-# print(' '*(no-i), end='')
-# print('* '*i)
+print(' '*(no-i), end='')
+print('* '*i)
 
 # QUESTIONS:
 # 41. WAP to print star pyramid
@@ -271,8 +271,8 @@
 # ============================================================
 
 # FORMULA:
-# spaces = no-j
-# stars = j
+spaces = no-j
+stars = j
 
 # DIAGRAM:
 """
@@ -284,7 +284,7 @@
 """
 
 # CODE STRUCTURE:
-# for j in range(no,0,-1)
+for j in range(no,0,-1)
 
 # QUESTIONS:
 # 46. WAP to print reverse pyramid
@@ -380,9 +380,9 @@
 
 # FORMULA:
 # print when:
-# j == 0
-# i == no-1
-# i == j
+j == 0
+i == no-1
+i == j
 
 # DIAGRAM:
 """
@@ -431,9 +431,9 @@ A B C D E
 # ============================================================
 
 # FORMULA:
-# print(i)
-# print(j)
-# print(count)
+print(i)
+print(j)
+print(count)
 
 # DIAGRAM:
 """
